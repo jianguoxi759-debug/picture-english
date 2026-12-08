@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", "WenQuanYi Micro Hei", "Droid Sans Fallback", "Segoe UI", sans-serif;
+  --color-paper: #f4ebe1;
+  --color-card: #fffdf9;
+  --color-ink: #2a2118;
+  --color-muted: #5a4638;
+  --color-line: #e4d5c4;
+  --color-clay: #e07a3d;
+  --color-clay-deep: #9a4316;
+  --color-sage: #24653d;
+  --color-sage-soft: #e3f0e4;
+  --color-danger: #9d342c;
+  --color-danger-soft: #f8e8e4;
+  --color-gold: #f3e2c4;
+}
+
+html {
+  background: #f4ebe1;
+  color: #2a2118;
+  color-scheme: light;
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  font-size: 18px;
+  line-height: 1.55;
+  background:
+    radial-gradient(ellipse 80% 40% at 50% -10%, rgba(224, 122, 61, 0.18), transparent 70%),
+    #f4ebe1;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button {
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+a {
+  touch-action: manipulation;
+}
+
+::selection {
+  background: #f3c7a4;
+}
+
+:focus-visible {
+  outline: 3px solid #e07a3d;
+  outline-offset: 3px;
+}
+
+.tap {
+  transition: transform 120ms ease;
+}
+
+.tap:active {
+  transform: scale(0.98);
+}
+
+@keyframes pe-draw {
+  from { stroke-dashoffset: 520; }
+  to { stroke-dashoffset: 0; }
+}
+
+.anim-draw {
+  stroke-dasharray: 520;
+  stroke-dashoffset: 520;
+  animation: pe-draw 1.5s ease forwards;
+}
+
+@keyframes pe-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.anim-bob {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: pe-bob 2.4s ease-in-out infinite;
+}
+
+@keyframes pe-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.anim-float {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pe-float 2.6s ease-in-out infinite;
+}
+
+@keyframes pe-pulse {
+  0%, 100% { opacity: 0.4; transform: scale(0.86); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+.anim-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pe-pulse 2s ease-in-out infinite;
+}
+
+@keyframes pe-dash {
+  to { stroke-dashoffset: -32; }
+}
+
+.anim-dash {
+  stroke-dasharray: 7 9;
+  animation: pe-dash 0.8s linear infinite;
+}
+
+@keyframes pe-spin {
+  to { transform: rotate(360deg); }
+}
+
+.anim-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pe-spin 8s linear infinite;
+}
+
+@keyframes pe-sway {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(6deg); }
+}
+
+.anim-sway {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: pe-sway 2.4s ease-in-out infinite;
+}
+
+@keyframes pe-flip {
+  0%, 35%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(0.08); }
+}
+
+.anim-flip {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pe-flip 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-draw,
+  .anim-bob,
+  .anim-float,
+  .anim-pulse,
+  .anim-dash,
+  .anim-spin,
+  .anim-sway,
+  .anim-flip,
+  .tap {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .anim-draw {
+    stroke-dashoffset: 0 !important;
+  }
+}

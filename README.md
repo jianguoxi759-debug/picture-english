@@ -1,3 +1,36 @@
-# New repo
+# 画面英语
 
-This repo was created by a Cursor cloud agent.
+别背中文意思，记住母语者脑中的画面。
+
+这是一个给中文使用者的手机优先网页。每个词只有一幅核心画面，例句都是这幅画的变化。内容是手写的教学例句，存在 `src/data/words.ts`。图画是页面里的 SVG，没有图片接口，也没有账号和服务器。
+
+## 怎么打开
+
+```bash
+npm install
+npm run dev
+```
+
+浏览器打开 http://127.0.0.1:5173 。
+
+生产包：
+
+```bash
+npm run build
+npm run preview
+```
+
+在 iPhone 或 iPad 的 Safari 里打开后，用「添加到主屏幕」。图标和 `manifest.webmanifest` 已经放在 `public/`。
+
+## 点哪里
+
+1. 首页看到这句话：「别背中文意思，记住母语者脑中的画面」，以及介词、短语动词、多义动词。
+2. 点「介词」，看到 on、in、at、over、through、off。
+3. 点 over，看弧线那幅核心画面、中文说明，和四句例句。
+4. 点句子旁边的喇叭，用浏览器的英语语音朗读（en-US）。
+5. 点「练一练」，看一句英语，在三幅画里选。选完会再看到核心画面。
+6. 做完以后，进度页显示记住的词和连续天数。进度存在这台设备的 localStorage，键名是 `picture-english.progress.v1`。
+
+## 没有做的
+
+登录、付款、服务器、统计、部署。朗读要靠设备自己的语音合成。这台电脑如果没有英语语音，按钮会提示暂时不能朗读。
