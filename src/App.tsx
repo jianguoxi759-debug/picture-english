@@ -1,26 +1,28 @@
 import { MotionConfig } from 'framer-motion'
-import { BrowserRouter, Link, Route, Routes } from 'react-router-dom'
+import { HashRouter, Link, Route, Routes } from 'react-router-dom'
 import { CategoryPage } from './pages/CategoryPage.tsx'
 import { HomePage } from './pages/HomePage.tsx'
 import { ProgressPage } from './pages/ProgressPage.tsx'
 import { QuizPage } from './pages/QuizPage.tsx'
+import { ReviewPage } from './pages/ReviewPage.tsx'
 import { WordPage } from './pages/WordPage.tsx'
 
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <HashRouter>
         <div className="min-h-svh bg-transparent text-ink">
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/c/:categoryId" element={<CategoryPage />} />
             <Route path="/w/:wordId" element={<WordPage />} />
             <Route path="/w/:wordId/quiz" element={<QuizPage />} />
+            <Route path="/review" element={<ReviewPage />} />
             <Route path="/progress" element={<ProgressPage />} />
             <Route path="*" element={<MissingPage />} />
           </Routes>
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </MotionConfig>
   )
 }

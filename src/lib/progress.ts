@@ -59,23 +59,48 @@ function shiftDays(days: number): string {
   return todayKey(next)
 }
 
-export function markLearned(wordId: string): Progress {
-  const prev = snapshot
-  const today = todayKey()
-  let streak = 1
-  if (prev.lastDate === today) streak = Math.max(prev.streak, 1)
-  else if (prev.lastDate === shiftDays(-1)) streak = prev.streak + 1
+function nextStreak(lastDate: string, streak: number, today: string): number {
+  if (lastDate === today) return Math.max(streak, 1)
+  if (lastDate === shiftDays(-1)) return streak + 1
+  return 1
+}
 
-  const learned = prev.learned.includes(wordId) ? prev.learned : [...prev.learned, wordId]
-  snapshot = {
-    learned,
-    streak,
-    lastDate: today,
-    quizzes: prev.quizzes + 1,
-  }
+function save(next: Progress) {
+  snapshot = next
   localStorage.setItem(KEY, JSON.stringify(snapshot))
   emit()
   return snapshot
+}
+
+export function markLearned(wordId: string): Progress {
+  const prev = snapshot
+  const today = todayKey()
+  const learned = prev.learned.includes(wordId) ? prev.learned : [...prev.learned, wordId]
+  return save({
+    learned,
+    streak: nextStreak(prev.lastDate, prev.streak, today),
+    lastDate: today,
+    quizzes: prev.quizzes + 1,
+  })
+}
+
+export function markStudied(wordIds: string[]): Progress {
+  const prev = snapshot
+  const today = todayKey()
+  const learned = [...prev.learned]
+  for (const wordId of wordIds) {
+    if (!learned.includes(wordId)) learned.push(wordId)
+  }
+  return save({
+    learned,
+    streak: nextStreak(prev.lastDate, prev.streak, today),
+    lastDate: today,
+    quizzes: prev.quizzes + 1,
+  })
+}
+
+export function todayKeyPublic(date = new Date()): string {
+  return todayKey(date)
 }
 
 export function useProgress(): Progress {

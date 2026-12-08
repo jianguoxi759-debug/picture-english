@@ -10,6 +10,7 @@ type FinishState = {
   wordId?: string
   score?: number
   total?: number
+  daily?: boolean
 }
 
 export function ProgressPage() {
@@ -43,7 +44,12 @@ export function ProgressPage() {
         </section>
       </div>
 
-      {finishedWord && typeof finish?.score === 'number' && typeof finish.total === 'number' ? (
+      {finish?.daily && typeof finish.score === 'number' && typeof finish.total === 'number' ? (
+        <p className="mt-4 rounded-2xl bg-gold px-4 py-3 text-[18px] leading-8">
+          今天的 10 词复习答对 {finish.score} / {finish.total}。答对的词记入学过。
+        </p>
+      ) : null}
+      {finishedWord && typeof finish?.score === 'number' && typeof finish.total === 'number' && !finish.daily ? (
         <p className="mt-4 rounded-2xl bg-gold px-4 py-3 text-[18px] leading-8">
           刚刚练完「{finishedWord.en}」，答对 {finish.score} / {finish.total}。
         </p>
