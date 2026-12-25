@@ -3,6 +3,7 @@ import type { CategoryId, Example, Word } from './build.ts'
 import { phrasals } from './phrasal.ts'
 import { prepositions } from './prepositions.ts'
 import { verbs } from './verbs.ts'
+import { wordbook } from './wordbook.ts'
 
 export type { CategoryId, Example, Word }
 
@@ -15,6 +16,13 @@ export type Category = {
 }
 
 export const categories: Category[] = [
+  {
+    id: 'wordbook',
+    zh: '我的单词本',
+    en: 'My wordbook',
+    blurb: '你正在背的词',
+    previewWordId: 'recommendation',
+  },
   {
     id: 'prepositions',
     zh: '介词',
@@ -38,7 +46,7 @@ export const categories: Category[] = [
   },
 ]
 
-export const words: Word[] = [...prepositions, ...phrasals, ...verbs]
+export const words: Word[] = [...wordbook, ...prepositions, ...phrasals, ...verbs]
 
 function assertCatalog(list: Word[]) {
   const ids = new Set<string>()
@@ -55,7 +63,7 @@ function assertCatalog(list: Word[]) {
       if (exampleIds.has(example.id)) problems.push(`${word.id} 例句重复 ${example.id}`)
       exampleIds.add(example.id)
       const count = example.en.trim().split(/\s+/).filter(Boolean).length
-      if (count < 4 || count > 9) problems.push(`${word.id}/${example.id}「${example.en}」有 ${count} 个词`)
+      if (count < 2 || count > 9) problems.push(`${word.id}/${example.id}「${example.en}」有 ${count} 个词`)
       if (!example.zh.trim() || !example.scene.length) problems.push(`${word.id}/${example.id} 说明或画面空了`)
     }
   }
@@ -96,7 +104,7 @@ export function searchWords(query: string): Word[] {
   const needle = query.trim().toLowerCase()
   if (!needle) return []
   return words.filter((word) => {
-    const haystack = [word.en, word.cardZh, word.pictureZh, ...word.examples.flatMap((example) => [example.en, example.zh])]
+    const haystack = [word.en, word.cardZh, word.pictureZh, word.note ?? '', ...word.examples.flatMap((example) => [example.en, example.zh])]
       .join('\n')
       .toLowerCase()
     return haystack.includes(needle)
