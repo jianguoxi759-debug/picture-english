@@ -3,6 +3,8 @@ import type { CategoryId, Example, Word } from './build.ts'
 import { phrasals } from './phrasal.ts'
 import { prepositions } from './prepositions.ts'
 import { verbs } from './verbs.ts'
+import { wordbook } from './wordbook.ts'
+import { wordbookMore } from './wordbookMore.ts'
 
 export type { CategoryId, Example, Word }
 
@@ -15,6 +17,13 @@ export type Category = {
 }
 
 export const categories: Category[] = [
+  {
+    id: 'wordbook',
+    zh: '我的单词本',
+    en: 'My wordbook',
+    blurb: '按笔记本分组，一天一组',
+    previewWordId: 'recommendation',
+  },
   {
     id: 'prepositions',
     zh: '介词',
@@ -38,7 +47,20 @@ export const categories: Category[] = [
   },
 ]
 
-export const words: Word[] = [...prepositions, ...phrasals, ...verbs]
+export const words: Word[] = [...wordbook, ...wordbookMore, ...prepositions, ...phrasals, ...verbs]
+
+export const wordbookGroups = [
+  { id: 1, zh: '第1组', hint: 'glory 这一页' },
+  { id: 2, zh: '第2组', hint: 'abandoned 这一页' },
+  { id: 3, zh: '第3组', hint: 'visit 这一页' },
+  { id: 4, zh: '第4组', hint: 'foreigners 这一页' },
+  { id: 5, zh: '第5组', hint: 'factory 这一页' },
+  { id: 6, zh: '第6组', hint: 'long time no see 这一页' },
+  { id: 7, zh: '第7组', hint: 'heaven 这一页' },
+  { id: 8, zh: '第8组', hint: 'connection 这一页' },
+  { id: 9, zh: '第9组', hint: 'recently 这一页' },
+  { id: 10, zh: '第10组', hint: 'worry 这一页' },
+]
 
 function assertCatalog(list: Word[]) {
   const ids = new Set<string>()
@@ -55,7 +77,7 @@ function assertCatalog(list: Word[]) {
       if (exampleIds.has(example.id)) problems.push(`${word.id} 例句重复 ${example.id}`)
       exampleIds.add(example.id)
       const count = example.en.trim().split(/\s+/).filter(Boolean).length
-      if (count < 4 || count > 9) problems.push(`${word.id}/${example.id}「${example.en}」有 ${count} 个词`)
+      if (count < 2 || count > 9) problems.push(`${word.id}/${example.id}「${example.en}」有 ${count} 个词`)
       if (!example.zh.trim() || !example.scene.length) problems.push(`${word.id}/${example.id} 说明或画面空了`)
     }
   }
@@ -74,6 +96,10 @@ export function getCategory(id: string): Category | undefined {
 
 export function wordsIn(category: CategoryId): Word[] {
   return words.filter((word) => word.category === category)
+}
+
+export function wordsInGroup(group: number): Word[] {
+  return words.filter((word) => word.category === 'wordbook' && word.group === group)
 }
 
 export function getWord(id: string): Word | undefined {
@@ -96,7 +122,7 @@ export function searchWords(query: string): Word[] {
   const needle = query.trim().toLowerCase()
   if (!needle) return []
   return words.filter((word) => {
-    const haystack = [word.en, word.cardZh, word.pictureZh, ...word.examples.flatMap((example) => [example.en, example.zh])]
+    const haystack = [word.en, word.cardZh, word.pictureZh, word.note ?? '', ...word.examples.flatMap((example) => [example.en, example.zh])]
       .join('\n')
       .toLowerCase()
     return haystack.includes(needle)

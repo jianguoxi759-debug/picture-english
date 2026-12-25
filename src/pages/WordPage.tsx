@@ -27,7 +27,11 @@ export function WordPage() {
   return (
     <>
       <Page className="pb-32">
-        <TopBar backTo={`/c/${category.id}`} backLabel={category.zh} title="核心画面" />
+        <TopBar
+          backTo={word.group ? `/c/wordbook?group=${word.group}` : `/c/${category.id}`}
+          backLabel={word.group ? `第${word.group}组` : category.zh}
+          title="核心画面"
+        />
         <div className="mt-3 flex items-start justify-between gap-3">
           <h2 className="text-[40px] font-semibold leading-tight tracking-tight" lang="en">
             {word.en}
@@ -43,6 +47,13 @@ export function WordPage() {
           <Scene wordId={word.id} variant="core" />
         </motion.div>
         <p className="mt-4 text-[19px] leading-8">{word.pictureZh}</p>
+        {word.focus ? <p className="mt-2 text-[17px] font-medium text-clay-deep">★ 重点</p> : null}
+        {word.note ? (
+          <section className="mt-4 rounded-[24px] bg-card p-4 ring-1 ring-line">
+            <h3 className="text-[18px] font-semibold">小提醒</h3>
+            <p className="mt-2 text-[17px] leading-7 text-muted">{word.note}</p>
+          </section>
+        ) : null}
 
         <h3 className="mt-8 text-[20px] font-semibold">同一幅画的变化</h3>
         <div className="mt-3 grid gap-4 md:grid-cols-2">

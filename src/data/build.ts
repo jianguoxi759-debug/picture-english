@@ -1,6 +1,6 @@
 import type { Glyph } from '../scenes/glyphs.ts'
 
-export type CategoryId = 'prepositions' | 'phrasal' | 'verbs'
+export type CategoryId = 'wordbook' | 'prepositions' | 'phrasal' | 'verbs'
 
 export type Example = {
   id: string
@@ -17,6 +17,9 @@ export type Word = {
   pictureZh: string
   scene: Glyph[]
   examples: Example[]
+  focus?: boolean
+  note?: string
+  group?: number
 }
 
 export function ex(id: string, en: string, zh: string, scene: Glyph[]): Example {
@@ -33,4 +36,8 @@ export function phrasal(word: Omit<Word, 'category'>): Word {
 
 export function verb(word: Omit<Word, 'category'>): Word {
   return { ...word, category: 'verbs' }
+}
+
+export function notebook(word: Omit<Word, 'category'>): Word {
+  return { ...word, category: 'wordbook' }
 }
