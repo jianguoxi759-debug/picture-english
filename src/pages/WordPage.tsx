@@ -27,7 +27,11 @@ export function WordPage() {
   return (
     <>
       <Page className="pb-32">
-        <TopBar backTo={`/c/${category.id}`} backLabel={category.zh} title="核心画面" />
+        <TopBar
+          backTo={word.group ? `/c/wordbook?group=${word.group}` : `/c/${category.id}`}
+          backLabel={word.group ? `第${word.group}组` : category.zh}
+          title="核心画面"
+        />
         <div className="mt-3 flex items-start justify-between gap-3">
           <h2 className="text-[40px] font-semibold leading-tight tracking-tight" lang="en">
             {word.en}

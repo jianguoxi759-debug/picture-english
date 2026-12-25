@@ -19,6 +19,7 @@ export type Word = {
   examples: Example[]
   focus?: boolean
   note?: string
+  group?: number
 }
 
 export function ex(id: string, en: string, zh: string, scene: Glyph[]): Example {

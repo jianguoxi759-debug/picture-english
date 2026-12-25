@@ -48,6 +48,7 @@ import {
 export const wordbook = [
   notebook({
     id: 'glory',
+    group: 1,
     en: 'glory',
     cardZh: '荣光',
     pictureZh: '荣光是一颗亮起来的星，落在做成一件事后的人身上。',
@@ -60,6 +61,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'ukraine',
+    group: 1,
     en: 'Ukraine',
     cardZh: '乌克兰',
     pictureZh: '乌克兰是地球上的一个国家，名字要大写。',
@@ -72,6 +74,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'employees',
+    group: 1,
     en: 'employees',
     cardZh: '雇员',
     pictureZh: '雇员是在一家公司里做事、领工资的人。复数结尾是 ees。',
@@ -85,6 +88,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'sec',
+    group: 1,
     en: 'sec',
     cardZh: '秒',
     pictureZh: 'sec 是 second 的简写，就是钟上很短的一秒。',
@@ -97,6 +101,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'fixed',
+    group: 1,
     en: 'fixed',
     cardZh: '固定的',
     pictureZh: '固定的东西被钉住，不会自己挪走。',
@@ -109,6 +114,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'schedule',
+    group: 1,
     en: 'schedule',
     cardZh: '计划/日程',
     pictureZh: '日程是一张按时间排好的计划表，下一件事写在格子里。',
@@ -122,6 +128,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'weather',
+    group: 1,
     en: 'weather',
     cardZh: '天气',
     pictureZh: '天气是头顶上的天：有太阳，也有云。',
@@ -134,6 +141,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'one-month',
+    group: 1,
     en: 'one month',
     cardZh: '一个月',
     pictureZh: '一个月是日历上走完的一整段，不是 January 那个一月。',
@@ -147,6 +155,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'two-months',
+    group: 1,
     en: 'two months',
     cardZh: '两个月',
     pictureZh: '两个月是两段月份接在一起，month 后面要加 s。',
@@ -160,6 +169,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'recommendation',
+    group: 1,
     en: 'recommendation',
     cardZh: '推荐',
     pictureZh: '推荐是把一样好东西递到对方面前，请他选用。',
@@ -173,6 +183,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'channels',
+    group: 1,
     en: 'channels',
     cardZh: '渠道',
     pictureZh: '渠道是一条条通路，东西或消息从这里流过去。',
@@ -185,6 +196,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'suffer',
+    group: 1,
     en: 'suffer',
     cardZh: '承受、受苦',
     pictureZh: '受苦是重东西压在身上，人还得撑着。',
@@ -197,6 +209,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'insomnia',
+    group: 1,
     en: 'insomnia',
     cardZh: '失眠症',
     pictureZh: '失眠是夜里躺在床上，眼睛还睁着，睡不着。',
@@ -209,6 +222,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'addicted',
+    group: 1,
     en: 'addicted',
     cardZh: '上瘾的',
     pictureZh: '上瘾是手一直伸向同一样东西，停不下来。',
@@ -221,6 +235,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'received',
+    group: 1,
     en: 'received',
     cardZh: '收到',
     pictureZh: '收到是东西从别人那边移到你手里，已经到了。',
@@ -233,6 +248,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'restaurant',
+    group: 1,
     en: 'restaurant',
     cardZh: '饭馆、餐厅',
     pictureZh: '餐厅是一张桌子、一杯饮料，人坐下来吃饭的地方。',
@@ -245,6 +261,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'ordering',
+    group: 1,
     en: 'ordering',
     cardZh: '点菜、下单',
     pictureZh: '点菜是看着单子，告诉对方你要哪一道。',
@@ -258,6 +275,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'alcohol',
+    group: 1,
     en: 'alcohol',
     cardZh: '酒精、酒',
     pictureZh: '酒是杯子里那种会让人发热的饮料，不是普通的水。',
@@ -270,6 +288,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'correct',
+    group: 1,
     en: 'correct',
     cardZh: '正确的 / 纠正',
     pictureZh: '正确是对上了那个勾。纠正是把错的改回到对的。',
@@ -282,6 +301,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'extremely',
+    group: 1,
     en: 'extremely',
     cardZh: '极其、非常',
     pictureZh: '极其是程度拉到很高，比普通的“很”还要再往上。',
@@ -295,6 +315,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'challenge',
+    group: 1,
     en: 'challenge',
     cardZh: '挑战',
     pictureZh: '挑战是面前有一座要跨过去的高坎，人迎上去。',
@@ -308,6 +329,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'translate',
+    group: 1,
     en: 'translate',
     cardZh: '翻译',
     pictureZh: '翻译是把一边的话，搬到另一边变成另一种说法。',
@@ -320,6 +342,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'most-of-the-time',
+    group: 1,
     en: 'most of the time',
     cardZh: '大多数时候',
     pictureZh: '大多数时候是时间条上占了大半，只有一小截例外。',
@@ -332,6 +355,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'use',
+    group: 1,
     en: 'use',
     cardZh: '用、使用',
     pictureZh: '使用是把工具拿到手里，让它做事。',
@@ -344,6 +368,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'usually',
+    group: 1,
     en: 'usually',
     cardZh: '通常',
     pictureZh: '通常是钟和日子一遍遍重复的那条老路。',
@@ -356,6 +381,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'patient',
+    group: 1,
     en: 'patient',
     cardZh: '耐心的',
     pictureZh: '耐心的人能等，不急着催。这个词作名词时，也指病人。',
@@ -369,6 +395,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'mining-company',
+    group: 1,
     en: 'mining company',
     cardZh: '矿业公司、矿企',
     pictureZh: '矿业公司是挖地下矿石、再把矿石运出来的公司。',
@@ -381,6 +408,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'woke-up',
+    group: 1,
     en: 'woke up',
     cardZh: '醒来',
     pictureZh: 'woke up 是 wake up 的过去式：人已经从睡着里醒过来了。',
@@ -393,6 +421,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'introverted',
+    group: 1,
     en: 'introverted',
     cardZh: '内向的',
     pictureZh: '内向的人把注意力收回到自己这边，不急着走向人群。',
@@ -406,6 +435,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'abandoned',
+    group: 2,
     en: 'abandoned',
     cardZh: '抛弃、放弃',
     pictureZh: '抛弃是人走开了，把原来带着的人或东西留在原地。',
@@ -418,6 +448,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'returning',
+    group: 2,
     en: 'returning',
     cardZh: '返回、回归',
     pictureZh: '返回是人沿着来路走回去，回到原来的地方。',
@@ -430,6 +461,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'cohabitation',
+    group: 2,
     en: 'cohabitation',
     cardZh: '同居',
     pictureZh: '同居是两个人住进同一座房子，一起过日子。',
@@ -442,6 +474,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'involved',
+    group: 2,
     en: 'involved',
     cardZh: '卷入、参与',
     pictureZh: '卷入是人走进事情的圈子里，成了其中一份。',
@@ -454,6 +487,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'one-of-them',
+    group: 2,
     en: 'one of them',
     cardZh: '其中之一',
     pictureZh: '其中之一是从一排东西里只点出那一个。',
@@ -466,6 +500,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'sick',
+    group: 2,
     en: 'sick',
     cardZh: '生病的、不舒服的',
     pictureZh: '生病是人躺下了，脸色不好，身体不舒服。',
@@ -478,6 +513,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'pharmacy',
+    group: 2,
     en: 'pharmacy',
     cardZh: '药店',
     pictureZh: '药店是买药的小店，门口就能看见药盒子。',
@@ -490,6 +526,7 @@ export const wordbook = [
   }),
   notebook({
     id: 'straight',
+    group: 2,
     en: 'straight',
     cardZh: '直的',
     pictureZh: '直的是一条不拐弯的线，人沿着它一直走。',
