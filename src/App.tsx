@@ -1,5 +1,6 @@
 import { MotionConfig } from 'framer-motion'
 import { HashRouter, Link, Route, Routes } from 'react-router-dom'
+import { BulkAddPage } from './pages/BulkAddPage.tsx'
 import { CategoryPage } from './pages/CategoryPage.tsx'
 import { HomePage } from './pages/HomePage.tsx'
 import { ProgressPage } from './pages/ProgressPage.tsx'
@@ -14,6 +15,7 @@ export default function App() {
         <div className="min-h-svh bg-transparent text-ink">
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/c/wordbook/add" element={<BulkAddPage />} />
             <Route path="/c/:categoryId" element={<CategoryPage />} />
             <Route path="/w/:wordId" element={<WordPage />} />
             <Route path="/w/:wordId/quiz" element={<QuizPage />} />

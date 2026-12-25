@@ -6,6 +6,7 @@ import { SpeakerButton } from '../components/SpeakerButton.tsx'
 import { TopBar } from '../components/TopBar.tsx'
 import { getWord } from '../data/words.ts'
 import type { Word } from '../data/words.ts'
+import { useCustomWords } from '../lib/customWords.ts'
 import { buildQuiz, type QuizQuestion } from '../lib/quiz.ts'
 import { markLearned } from '../lib/progress.ts'
 import { useTitle } from '../lib/useTitle.ts'
@@ -13,6 +14,7 @@ import { Scene } from '../scenes/Scene.tsx'
 
 export function QuizPage() {
   const { wordId = '' } = useParams()
+  useCustomWords()
   const word = getWord(wordId)
   useTitle(word ? `练一练 · ${word.en}` : '练一练')
 

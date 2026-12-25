@@ -2,6 +2,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { Page } from '../components/Page.tsx'
 import { TopBar } from '../components/TopBar.tsx'
 import { getWord } from '../data/words.ts'
+import { useCustomWords } from '../lib/customWords.ts'
 import { useProgress } from '../lib/progress.ts'
 import { useTitle } from '../lib/useTitle.ts'
 import { Scene } from '../scenes/Scene.tsx'
@@ -15,6 +16,7 @@ type FinishState = {
 
 export function ProgressPage() {
   const progress = useProgress()
+  useCustomWords()
   const location = useLocation()
   const finish = (location.state ?? null) as FinishState | null
   const finishedWord = finish?.wordId ? getWord(finish.wordId) : undefined

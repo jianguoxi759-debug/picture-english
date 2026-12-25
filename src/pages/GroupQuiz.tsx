@@ -5,19 +5,22 @@ import { Page } from '../components/Page.tsx'
 import { SpeakerButton } from '../components/SpeakerButton.tsx'
 import { TopBar } from '../components/TopBar.tsx'
 import { getWord, wordsInGroup } from '../data/words.ts'
+import { CUSTOM_GROUP, CUSTOM_GROUP_ZH, useCustomWords } from '../lib/customWords.ts'
 import { markStudied, todayKeyPublic } from '../lib/progress.ts'
 import { buildDaily, type ReviewQuestion } from '../lib/review.ts'
 import { useTitle } from '../lib/useTitle.ts'
 import { Scene } from '../scenes/Scene.tsx'
 
 export function GroupQuiz({ group }: { group: number }) {
+  useCustomWords()
   const words = wordsInGroup(group)
   const [questions] = useState<ReviewQuestion[]>(() => buildDaily(`${todayKeyPublic()}-group-${group}`, words, words.length))
-  useTitle(`第${group}组 · 练一练`)
-  return <GroupQuizScreen group={group} questions={questions} />
+  const groupLabel = group === CUSTOM_GROUP ? CUSTOM_GROUP_ZH : `第${group}组`
+  useTitle(`${groupLabel} · 练一练`)
+  return <GroupQuizScreen group={group} groupLabel={groupLabel} questions={questions} />
 }
 
-function GroupQuizScreen({ group, questions }: { group: number; questions: ReviewQuestion[] }) {
+function GroupQuizScreen({ group, groupLabel, questions }: { group: number; groupLabel: string; questions: ReviewQuestion[] }) {
   const navigate = useNavigate()
   const feedbackRef = useRef<HTMLElement>(null)
   const [index, setIndex] = useState(0)
@@ -66,7 +69,7 @@ function GroupQuizScreen({ group, questions }: { group: number; questions: Revie
   return (
     <>
       <Page className={picked ? 'pb-32' : 'pb-10'}>
-        <TopBar backTo={`/c/wordbook?group=${group}`} backLabel={`第${group}组`} title="练这一组" />
+        <TopBar backTo={`/c/wordbook?group=${group}`} backLabel={groupLabel} title="练这一组" />
         <p className="mt-3 text-[17px] font-medium text-clay-deep">
           第 {index + 1} / {questions.length} 题
         </p>

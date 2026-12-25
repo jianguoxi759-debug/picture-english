@@ -4,11 +4,13 @@ import { Mark } from '../components/Mark.tsx'
 import { Page } from '../components/Page.tsx'
 import { Scene } from '../scenes/Scene.tsx'
 import { categories, learnedIn, searchWords, wordsIn } from '../data/words.ts'
+import { useCustomWords } from '../lib/customWords.ts'
 import { useProgress } from '../lib/progress.ts'
 import { useTitle } from '../lib/useTitle.ts'
 
 export function HomePage() {
   const progress = useProgress()
+  useCustomWords()
   const [query, setQuery] = useState('')
   const matches = searchWords(query)
   useTitle('画面英语')

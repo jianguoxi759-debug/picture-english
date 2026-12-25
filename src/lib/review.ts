@@ -1,5 +1,4 @@
-import type { Word } from '../data/words.ts'
-import { words } from '../data/words.ts'
+import { allWords, type Word } from '../data/words.ts'
 
 export type PictureRef = {
   wordId: string
@@ -45,17 +44,24 @@ function shuffle<T>(items: T[], seed: number): T[] {
   return copy
 }
 
-export function buildDaily(day: string, source: Word[] = words, count = 10): ReviewQuestion[] {
+export function buildDaily(day: string, source: Word[] = allWords(), count = 10): ReviewQuestion[] {
   const order = shuffle(source, hash(day))
+  const pool = order.length >= 3 ? order : shuffle(allWords(), hash(`${day}-pool`))
   return order.slice(0, count).map((word, index) => {
     const example = word.examples[index % word.examples.length]
     const options: PictureRef[] = [
-      { wordId: order[(index + 11) % order.length].id, variant: 'core' },
-      { wordId: order[(index + 23) % order.length].id, variant: 'core' },
+      { wordId: pool[(index + 11) % pool.length].id, variant: 'core' },
+      { wordId: pool[(index + 23) % pool.length].id, variant: 'core' },
     ].filter((option) => option.wordId !== word.id)
     while (options.length < 2) {
-      const extra = order[(index + 30 + options.length) % order.length]
-      if (extra.id !== word.id) options.push({ wordId: extra.id, variant: 'core' })
+      const extra = pool[(index + 30 + options.length) % pool.length]
+      if (extra.id !== word.id && !options.some((option) => option.wordId === extra.id)) {
+        options.push({ wordId: extra.id, variant: 'core' })
+      } else {
+        const fallback = pool.find((item) => item.id !== word.id && !options.some((option) => option.wordId === item.id))
+        if (!fallback) break
+        options.push({ wordId: fallback.id, variant: 'core' })
+      }
     }
     const pictures = options.slice(0, 2)
     pictures.splice(index % 3, 0, { wordId: word.id, variant: example.id })

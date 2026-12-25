@@ -5,12 +5,14 @@ import { Page } from '../components/Page.tsx'
 import { SpeakerButton } from '../components/SpeakerButton.tsx'
 import { TopBar } from '../components/TopBar.tsx'
 import { getWord } from '../data/words.ts'
+import { useCustomWords } from '../lib/customWords.ts'
 import { markStudied, todayKeyPublic } from '../lib/progress.ts'
 import { buildDaily, type ReviewQuestion } from '../lib/review.ts'
 import { useTitle } from '../lib/useTitle.ts'
 import { Scene } from '../scenes/Scene.tsx'
 
 export function ReviewPage() {
+  useCustomWords()
   const [questions] = useState<ReviewQuestion[]>(() => buildDaily(todayKeyPublic()))
   useTitle('每日 10 词 · 画面英语')
   return <ReviewScreen key={todayKeyPublic()} questions={questions} />

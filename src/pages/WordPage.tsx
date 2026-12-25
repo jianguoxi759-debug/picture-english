@@ -1,14 +1,17 @@
-import { Link, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Page } from '../components/Page.tsx'
 import { SpeakerButton } from '../components/SpeakerButton.tsx'
 import { TopBar } from '../components/TopBar.tsx'
 import { getCategory, getWord } from '../data/words.ts'
+import { CUSTOM_GROUP, CUSTOM_GROUP_ZH, deleteCustomWord, isCustomWordId, useCustomWords } from '../lib/customWords.ts'
 import { useTitle } from '../lib/useTitle.ts'
 import { Scene } from '../scenes/Scene.tsx'
 
 export function WordPage() {
   const { wordId = '' } = useParams()
+  const navigate = useNavigate()
+  useCustomWords()
   const word = getWord(wordId)
   const category = word ? getCategory(word.category) : undefined
   useTitle(word ? `${word.en} · 画面英语` : '画面英语')
@@ -24,12 +27,15 @@ export function WordPage() {
     )
   }
 
+  const custom = isCustomWordId(word.id)
+  const groupLabel = word.group === CUSTOM_GROUP ? CUSTOM_GROUP_ZH : word.group ? `第${word.group}组` : category.zh
+
   return (
     <>
       <Page className="pb-32">
         <TopBar
           backTo={word.group ? `/c/wordbook?group=${word.group}` : `/c/${category.id}`}
-          backLabel={word.group ? `第${word.group}组` : category.zh}
+          backLabel={groupLabel}
           title="核心画面"
         />
         <div className="mt-3 flex items-start justify-between gap-3">
@@ -53,6 +59,18 @@ export function WordPage() {
             <h3 className="text-[18px] font-semibold">小提醒</h3>
             <p className="mt-2 text-[17px] leading-7 text-muted">{word.note}</p>
           </section>
+        ) : null}
+        {custom ? (
+          <button
+            type="button"
+            className="tap mt-4 flex h-12 w-full items-center justify-center rounded-2xl bg-danger-soft text-[17px] font-medium text-danger"
+            onClick={() => {
+              deleteCustomWord(word.id)
+              navigate(`/c/wordbook?group=${CUSTOM_GROUP}`)
+            }}
+          >
+            删除这个词
+          </button>
         ) : null}
 
         <h3 className="mt-8 text-[20px] font-semibold">同一幅画的变化</h3>

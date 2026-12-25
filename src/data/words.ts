@@ -1,4 +1,5 @@
 import type { Glyph } from '../scenes/glyphs.ts'
+import { CUSTOM_GROUP, customWordList } from '../lib/customWords.ts'
 import type { CategoryId, Example, Word } from './build.ts'
 import { phrasals } from './phrasal.ts'
 import { prepositions } from './prepositions.ts'
@@ -94,16 +95,21 @@ export function getCategory(id: string): Category | undefined {
   return categories.find((category) => category.id === id)
 }
 
+export function allWords(): Word[] {
+  return [...words, ...customWordList()]
+}
+
 export function wordsIn(category: CategoryId): Word[] {
-  return words.filter((word) => word.category === category)
+  return allWords().filter((word) => word.category === category)
 }
 
 export function wordsInGroup(group: number): Word[] {
+  if (group === CUSTOM_GROUP) return customWordList()
   return words.filter((word) => word.category === 'wordbook' && word.group === group)
 }
 
 export function getWord(id: string): Word | undefined {
-  return words.find((word) => word.id === id)
+  return words.find((word) => word.id === id) ?? customWordList().find((word) => word.id === id)
 }
 
 export function sceneFor(wordId: string, variant: string): Glyph[] | undefined {
@@ -121,7 +127,7 @@ export function learnedIn(category: CategoryId, learned: string[]): number {
 export function searchWords(query: string): Word[] {
   const needle = query.trim().toLowerCase()
   if (!needle) return []
-  return words.filter((word) => {
+  return allWords().filter((word) => {
     const haystack = [word.en, word.cardZh, word.pictureZh, word.note ?? '', ...word.examples.flatMap((example) => [example.en, example.zh])]
       .join('\n')
       .toLowerCase()
