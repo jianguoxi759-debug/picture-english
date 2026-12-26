@@ -1,5 +1,5 @@
 import type { Word } from '../data/words.ts'
-import { words } from '../data/words.ts'
+import { getWord, words } from '../data/words.ts'
 
 export type PictureRef = {
   wordId: string
@@ -45,26 +45,56 @@ function shuffle<T>(items: T[], seed: number): T[] {
   return copy
 }
 
+function exampleZh(word: Word, variant: string): string | undefined {
+  return word.examples.find((example) => example.id === variant)?.zh
+}
+
+function pickExample(word: Word, seed: number, usedZh: Set<string>) {
+  const unused = word.examples.filter((example) => !usedZh.has(example.zh))
+  const pool = unused.length > 0 ? unused : word.examples
+  return pool[seed % pool.length]
+}
+
+export function reviewOptionZh(option: PictureRef, question: ReviewQuestion): string {
+  if (option.wordId === question.wordId && option.variant === question.exampleId) return question.zh
+  const optionWord = getWord(option.wordId)
+  if (!optionWord) return '中文意思'
+  return exampleZh(optionWord, option.variant) ?? optionWord.cardZh
+}
+
 export function buildDaily(day: string, source: Word[] = words, count = 10): ReviewQuestion[] {
   const order = shuffle(source, hash(day))
   return order.slice(0, count).map((word, index) => {
     const example = word.examples[index % word.examples.length]
-    const options: PictureRef[] = [
-      { wordId: order[(index + 11) % order.length].id, variant: 'core' },
-      { wordId: order[(index + 23) % order.length].id, variant: 'core' },
-    ].filter((option) => option.wordId !== word.id)
-    while (options.length < 2) {
-      const extra = order[(index + 30 + options.length) % order.length]
-      if (extra.id !== word.id) options.push({ wordId: extra.id, variant: 'core' })
+    const usedIds = new Set<string>([word.id])
+    const usedZh = new Set<string>([example.zh])
+    const distractors: PictureRef[] = []
+
+    const tryAdd = (candidate: Word | undefined, seed: number) => {
+      if (!candidate || usedIds.has(candidate.id) || distractors.length >= 2) return
+      const picked = pickExample(candidate, seed, usedZh)
+      if (!picked || usedZh.has(picked.zh)) return
+      usedIds.add(candidate.id)
+      usedZh.add(picked.zh)
+      distractors.push({ wordId: candidate.id, variant: picked.id })
     }
-    const pictures = options.slice(0, 2)
-    pictures.splice(index % 3, 0, { wordId: word.id, variant: example.id })
+
+    tryAdd(order[(index + 11) % order.length], index + 11)
+    tryAdd(order[(index + 23) % order.length], index + 23)
+    let extra = 0
+    while (distractors.length < 2 && extra < order.length) {
+      tryAdd(order[(index + 30 + extra) % order.length], index + 30 + extra)
+      extra += 1
+    }
+
+    const options = distractors.slice(0, 2)
+    options.splice(index % 3, 0, { wordId: word.id, variant: example.id })
     return {
       wordId: word.id,
       exampleId: example.id,
       sentence: example.en,
       zh: example.zh,
-      options: pictures,
+      options,
     }
   })
 }

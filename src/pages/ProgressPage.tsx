@@ -2,6 +2,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { Page } from '../components/Page.tsx'
 import { TopBar } from '../components/TopBar.tsx'
 import { getWord } from '../data/words.ts'
+import { hasIllustration } from '../lib/illustration.ts'
 import { useProgress } from '../lib/progress.ts'
 import { useTitle } from '../lib/useTitle.ts'
 import { Scene } from '../scenes/Scene.tsx'
@@ -76,9 +77,11 @@ export function ProgressPage() {
               to={`/w/${word.id}`}
               className="tap flex items-center gap-3 rounded-[24px] bg-card p-3 ring-1 ring-line"
             >
-              <div className="w-28 shrink-0 overflow-hidden rounded-2xl">
-                <Scene wordId={word.id} variant="core" />
-              </div>
+              {hasIllustration(word) ? (
+                <div className="w-28 shrink-0 overflow-hidden rounded-2xl">
+                  <Scene wordId={word.id} variant="core" />
+                </div>
+              ) : null}
               <div>
                 <div className="text-[22px] font-semibold" lang="en">
                   {word.en}
