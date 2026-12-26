@@ -109,8 +109,11 @@ export function speakEnglish(text: string, owner: string, onError?: () => void):
       finish()
       return
     }
-    if (my === token) onError?.()
-    finish()
+    if (my === token) {
+      onError?.()
+      if (activeUtterance === utter) activeUtterance = null
+      emit(null)
+    }
   }
 
   try {

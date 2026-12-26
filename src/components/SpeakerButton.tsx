@@ -4,9 +4,11 @@ import { speakEnglish, subscribeSpeech } from '../lib/speech.ts'
 export function SpeakerButton({ text }: { text: string }) {
   const id = useId()
   const [owner, setOwner] = useState<string | null>(null)
-  const [unavailable, setUnavailable] = useState(false)
-  const [playbackError, setPlaybackError] = useState(false)
+  const [unavailableFor, setUnavailableFor] = useState<string | null>(null)
+  const [errorFor, setErrorFor] = useState<string | null>(null)
   const speaking = owner === id
+  const unavailable = unavailableFor === text
+  const playbackError = errorFor === text
 
   useEffect(() => subscribeSpeech(setOwner), [])
 
@@ -20,9 +22,9 @@ export function SpeakerButton({ text }: { text: string }) {
         aria-label={`朗读：${text}`}
         aria-pressed={speaking}
         onClick={() => {
-          setPlaybackError(false)
-          const ok = speakEnglish(text, id, () => setPlaybackError(true))
-          setUnavailable(!ok)
+          setErrorFor(null)
+          const ok = speakEnglish(text, id, () => setErrorFor(text))
+          setUnavailableFor(ok ? null : text)
         }}
       >
         <SpeakerIcon />
@@ -38,7 +40,7 @@ export function SpeakerButton({ text }: { text: string }) {
         </span>
       ) : null}
       {playbackError ? (
-        <span role="status" className="max-w-44 text-right text-[17px] leading-6 text-muted">
+        <span role="status" className="w-28 text-right text-[15px] leading-5 text-muted">
           没声音请关掉手机静音键并调大音量
         </span>
       ) : null}
