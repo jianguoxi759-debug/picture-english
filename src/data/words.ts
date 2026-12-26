@@ -22,7 +22,7 @@ export const categories: Category[] = [
     zh: '我的单词本',
     en: 'My wordbook',
     blurb: '按笔记本分组，一天一组',
-    previewWordId: 'recommendation',
+    previewWordId: 'visit',
   },
   {
     id: 'prepositions',
@@ -72,6 +72,9 @@ function assertCatalog(list: Word[]) {
       problems.push(`${word.id} 例句数量 ${word.examples.length}`)
     }
     if (word.scene.length === 0) problems.push(`${word.id} 没有核心画面`)
+    if (word.category === 'wordbook' && (word.pos == null || typeof word.showScene !== 'boolean')) {
+      problems.push(`${word.id} 没有标明词性或是否显示画面`)
+    }
     const exampleIds = new Set<string>()
     for (const example of word.examples) {
       if (exampleIds.has(example.id)) problems.push(`${word.id} 例句重复 ${example.id}`)

@@ -2,6 +2,17 @@ import type { Glyph } from '../scenes/glyphs.ts'
 
 export type CategoryId = 'wordbook' | 'prepositions' | 'phrasal' | 'verbs'
 
+export type WordPos =
+  | 'verb'
+  | 'preposition'
+  | 'adjective'
+  | 'collocation'
+  | 'noun'
+  | 'adverb'
+  | 'pronoun'
+  | 'conjunction'
+  | 'sentence'
+
 export type Example = {
   id: string
   en: string
@@ -20,6 +31,8 @@ export type Word = {
   focus?: boolean
   note?: string
   group?: number
+  pos?: WordPos
+  showScene?: boolean
 }
 
 export function ex(id: string, en: string, zh: string, scene: Glyph[]): Example {

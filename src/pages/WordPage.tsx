@@ -4,7 +4,7 @@ import { Page } from '../components/Page.tsx'
 import { SpeakerButton } from '../components/SpeakerButton.tsx'
 import { TopBar } from '../components/TopBar.tsx'
 import { getCategory, getWord } from '../data/words.ts'
-import { isLongSentence } from '../lib/sentence.ts'
+import { hasIllustration, isSentenceEntry } from '../lib/illustration.ts'
 import { useTitle } from '../lib/useTitle.ts'
 import { Scene } from '../scenes/Scene.tsx'
 
@@ -12,7 +12,8 @@ export function WordPage() {
   const { wordId = '' } = useParams()
   const word = getWord(wordId)
   const category = word ? getCategory(word.category) : undefined
-  const longSentence = word ? isLongSentence(word.en) : false
+  const showScene = word ? hasIllustration(word) : false
+  const sentenceEntry = word ? isSentenceEntry(word) : false
   useTitle(word ? `${word.en} · 画面英语` : '画面英语')
 
   if (!word || !category) {
@@ -32,7 +33,7 @@ export function WordPage() {
         <TopBar
           backTo={word.group ? `/c/wordbook?group=${word.group}` : `/c/${category.id}`}
           backLabel={word.group ? `第${word.group}组` : category.zh}
-          title={longSentence ? '句子' : '核心画面'}
+          title={showScene ? '核心画面' : sentenceEntry ? '句子' : '词卡'}
         />
         <div className="mt-3 flex items-start justify-between gap-3">
           <h2 className="text-[40px] font-semibold leading-tight tracking-tight" lang="en">
@@ -40,7 +41,7 @@ export function WordPage() {
           </h2>
           <SpeakerButton text={word.en} />
         </div>
-        {longSentence ? null : (
+        {showScene ? (
           <motion.div
             initial={{ opacity: 0, scale: 0.97 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -49,7 +50,7 @@ export function WordPage() {
           >
             <Scene wordId={word.id} variant="core" />
           </motion.div>
-        )}
+        ) : null}
         <p className="mt-4 text-[19px] leading-8">{word.pictureZh}</p>
         {word.focus ? <p className="mt-2 text-[17px] font-medium text-clay-deep">★ 重点</p> : null}
         {word.note ? (

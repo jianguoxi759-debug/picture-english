@@ -4,6 +4,7 @@ import { Mark } from '../components/Mark.tsx'
 import { Page } from '../components/Page.tsx'
 import { Scene } from '../scenes/Scene.tsx'
 import { categories, learnedIn, searchWords, wordsIn } from '../data/words.ts'
+import { hasIllustration } from '../lib/illustration.ts'
 import { useProgress } from '../lib/progress.ts'
 import { useTitle } from '../lib/useTitle.ts'
 
@@ -59,9 +60,11 @@ export function HomePage() {
           {matches.length === 0 ? <p className="text-[18px] leading-8">没有找到这个词。</p> : null}
           {matches.map((word) => (
             <Link key={word.id} to={`/w/${word.id}`} className="tap flex items-center gap-3 rounded-[24px] bg-card p-3 ring-1 ring-line">
-              <div className="w-28 shrink-0 overflow-hidden rounded-2xl">
-                <Scene wordId={word.id} variant="core" />
-              </div>
+              {hasIllustration(word) ? (
+                <div className="w-28 shrink-0 overflow-hidden rounded-2xl">
+                  <Scene wordId={word.id} variant="core" />
+                </div>
+              ) : null}
               <div>
                 <div className="text-[22px] font-semibold" lang="en">
                   {word.en}
