@@ -5,6 +5,7 @@ export function SpeakerButton({ text }: { text: string }) {
   const id = useId()
   const [owner, setOwner] = useState<string | null>(null)
   const [unavailable, setUnavailable] = useState(false)
+  const [playbackError, setPlaybackError] = useState(false)
   const speaking = owner === id
 
   useEffect(() => subscribeSpeech(setOwner), [])
@@ -19,7 +20,8 @@ export function SpeakerButton({ text }: { text: string }) {
         aria-label={`朗读：${text}`}
         aria-pressed={speaking}
         onClick={() => {
-          const ok = speakEnglish(text, id)
+          setPlaybackError(false)
+          const ok = speakEnglish(text, id, () => setPlaybackError(true))
           setUnavailable(!ok)
         }}
       >
@@ -33,6 +35,11 @@ export function SpeakerButton({ text }: { text: string }) {
       {unavailable ? (
         <span role="status" className="max-w-36 text-right text-[17px] leading-6 text-muted">
           这台设备暂时不能朗读
+        </span>
+      ) : null}
+      {playbackError ? (
+        <span role="status" className="max-w-44 text-right text-[17px] leading-6 text-muted">
+          没声音请关掉手机静音键并调大音量
         </span>
       ) : null}
     </div>

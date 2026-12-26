@@ -6,6 +6,7 @@ import { Scene } from '../scenes/Scene.tsx'
 import { getCategory, isCategoryId, learnedIn, wordbookGroups, wordsIn, wordsInGroup } from '../data/words.ts'
 import type { Word } from '../data/words.ts'
 import { useProgress } from '../lib/progress.ts'
+import { isLongSentence } from '../lib/sentence.ts'
 import { useTitle } from '../lib/useTitle.ts'
 import { GroupQuiz } from './GroupQuiz.tsx'
 
@@ -110,7 +111,7 @@ function WordbookPage({
           {wordbookGroups.map((item) => {
             const groupWords = wordsInGroup(item.id)
             const done = groupWords.filter((word) => learned.includes(word.id)).length
-            const preview = groupWords[0]
+            const preview = groupWords.find((word) => !isLongSentence(word.en)) ?? groupWords[0]
             return (
               <Link
                 key={item.id}
@@ -143,15 +144,18 @@ function WordbookPage({
 }
 
 function WordCard({ word }: { word: Word }) {
+  const longSentence = isLongSentence(word.en)
   return (
     <Link
       to={`/w/${word.id}`}
       className="tap rounded-[24px] bg-card p-3 shadow-[0_8px_22px_rgba(80,48,16,0.05)] ring-1 ring-line"
     >
-      <div className="overflow-hidden rounded-2xl">
-        <Scene wordId={word.id} variant="core" />
-      </div>
-      <div className="mt-2 text-[22px] font-semibold" lang="en">
+      {longSentence ? null : (
+        <div className="overflow-hidden rounded-2xl">
+          <Scene wordId={word.id} variant="core" />
+        </div>
+      )}
+      <div className={`${longSentence ? '' : 'mt-2 '}text-[22px] font-semibold`} lang="en">
         {word.en}
       </div>
       {word.focus ? <p className="text-[15px] font-medium text-clay-deep">★ 重点</p> : null}
