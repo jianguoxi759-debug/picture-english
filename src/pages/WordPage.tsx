@@ -4,6 +4,7 @@ import { Page } from '../components/Page.tsx'
 import { SpeakerButton } from '../components/SpeakerButton.tsx'
 import { TopBar } from '../components/TopBar.tsx'
 import { getCategory, getWord } from '../data/words.ts'
+import { hasIllustration, isSentenceEntry } from '../lib/illustration.ts'
 import { useTitle } from '../lib/useTitle.ts'
 import { Scene } from '../scenes/Scene.tsx'
 
@@ -11,6 +12,8 @@ export function WordPage() {
   const { wordId = '' } = useParams()
   const word = getWord(wordId)
   const category = word ? getCategory(word.category) : undefined
+  const showScene = word ? hasIllustration(word) : false
+  const sentenceEntry = word ? isSentenceEntry(word) : false
   useTitle(word ? `${word.en} · 画面英语` : '画面英语')
 
   if (!word || !category) {
@@ -30,7 +33,7 @@ export function WordPage() {
         <TopBar
           backTo={word.group ? `/c/wordbook?group=${word.group}` : `/c/${category.id}`}
           backLabel={word.group ? `第${word.group}组` : category.zh}
-          title="核心画面"
+          title={showScene ? '核心画面' : sentenceEntry ? '句子' : '词卡'}
         />
         <div className="mt-3 flex items-start justify-between gap-3">
           <h2 className="text-[40px] font-semibold leading-tight tracking-tight" lang="en">
@@ -38,14 +41,16 @@ export function WordPage() {
           </h2>
           <SpeakerButton text={word.en} />
         </div>
-        <motion.div
-          initial={{ opacity: 0, scale: 0.97 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.45, ease: 'easeOut' }}
-          className="mt-3 overflow-hidden rounded-[28px] shadow-[0_12px_32px_rgba(80,48,16,0.08)] ring-1 ring-line"
-        >
-          <Scene wordId={word.id} variant="core" />
-        </motion.div>
+        {showScene ? (
+          <motion.div
+            initial={{ opacity: 0, scale: 0.97 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.45, ease: 'easeOut' }}
+            className="mt-3 overflow-hidden rounded-[28px] shadow-[0_12px_32px_rgba(80,48,16,0.08)] ring-1 ring-line"
+          >
+            <Scene wordId={word.id} variant="core" />
+          </motion.div>
+        ) : null}
         <p className="mt-4 text-[19px] leading-8">{word.pictureZh}</p>
         {word.focus ? <p className="mt-2 text-[17px] font-medium text-clay-deep">★ 重点</p> : null}
         {word.note ? (
@@ -55,7 +60,7 @@ export function WordPage() {
           </section>
         ) : null}
 
-        <h3 className="mt-8 text-[20px] font-semibold">同一幅画的变化</h3>
+        <h3 className="mt-8 text-[20px] font-semibold">例句</h3>
         <div className="mt-3 grid gap-4 md:grid-cols-2">
           {word.examples.map((example, index) => (
             <motion.article
@@ -65,10 +70,7 @@ export function WordPage() {
               transition={{ delay: 0.06 * index, duration: 0.35 }}
               className="rounded-[24px] bg-card p-4 ring-1 ring-line"
             >
-              <div className="overflow-hidden rounded-2xl">
-                <Scene wordId={word.id} variant={example.id} />
-              </div>
-              <div className="mt-3 flex items-start justify-between gap-3">
+              <div className="flex items-start justify-between gap-3">
                 <p className="text-[20px] font-semibold leading-8" lang="en">
                   {example.en}
                 </p>
