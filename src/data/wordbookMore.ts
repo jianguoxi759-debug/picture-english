@@ -12,9 +12,9 @@ export const wordbookMore = [
     pictureZh: '拜访；参观',
     scene: notebookScene('visit', 9, 0),
     examples: [
-      ex('e1', 'I visit my aunt today.', '我今天去拜访阿姨。', notebookScene('visit', 9, 1)),
+      ex('e1', 'I visit my aunt today.', '我今天去看望阿姨。', notebookScene('visit', 9, 1)),
       ex('e2', 'They visit us on Sunday.', '他们星期天来拜访我们。', notebookScene('visit', 9, 2)),
-      ex('e3', 'Please visit the new office.', '请去拜访一下新办公室。', notebookScene('visit', 9, 3)),
+      ex('e3', 'Please visit the new office.', '请参观一下新办公室。', notebookScene('visit', 9, 3)),
     ],
   }),
   notebook({
@@ -57,7 +57,7 @@ export const wordbookMore = [
     pictureZh: '承认；认罪',
     scene: notebookScene('talk', 4, 0),
     examples: [
-      ex('e1', 'He confessed the truth today.', '他今天承认了真相。', notebookScene('talk', 4, 1)),
+      ex('e1', 'He confessed the truth.', '他承认了真相。', notebookScene('talk', 4, 1)),
       ex('e2', 'She confessed to the teacher.', '她向老师承认了。', notebookScene('talk', 4, 2)),
       ex('e3', 'They confessed after the talk.', '谈过以后他们承认了。', notebookScene('talk', 4, 3)),
     ],
@@ -179,7 +179,7 @@ export const wordbookMore = [
     scene: notebookScene('money', 17, 0),
     examples: [
       ex('e1', 'More and more people come.', '来的人越来越多。', notebookScene('money', 17, 1)),
-      ex('e2', 'It gets more and more cold.', '天气越来越冷。', notebookScene('money', 17, 2)),
+      ex('e2', 'It gets colder and colder.', '天气越来越冷。', notebookScene('money', 17, 2)),
       ex('e3', 'We need more and more time.', '我们需要越来越多的时间。', notebookScene('money', 17, 3)),
     ],
   }),
@@ -210,7 +210,7 @@ export const wordbookMore = [
     note: '名词 wages 是工资。动词 wage 常说 wage war，意思是发动战争。',
     scene: notebookScene('money', 35, 0),
     examples: [
-      ex('e1', 'His wages arrive on Friday.', '他的工资星期五到。', notebookScene('money', 35, 1)),
+      ex('e1', 'His wages arrive on Friday.', '他的工资星期五到账。', notebookScene('money', 35, 1)),
       ex('e2', 'The wages are not high.', '工资不高。', notebookScene('money', 35, 2)),
       ex('e3', 'They wage war on waste.', '他们向浪费宣战。', notebookScene('money', 35, 3)),
     ],
@@ -226,7 +226,7 @@ export const wordbookMore = [
     scene: notebookScene('money', 48, 0),
     examples: [
       ex('e1', 'Today is payday for us.', '今天是我们的发薪日。', notebookScene('money', 48, 1)),
-      ex('e2', 'Payday comes every month.', '发薪日每个月都来。', notebookScene('money', 48, 2)),
+      ex('e2', 'Payday comes every month.', '每个月都有发薪日。', notebookScene('money', 48, 2)),
       ex('e3', 'I save money after payday.', '发薪日之后我存钱。', notebookScene('money', 48, 3)),
     ],
   }),
@@ -242,7 +242,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'This coat is too expensive.', '这件外套太贵了。', notebookScene('money', 33, 1)),
       ex('e2', 'The meal was expensive.', '这顿饭很贵。', notebookScene('money', 33, 2)),
-      ex('e3', 'Do not buy expensive gifts.', '别买太贵的礼物。', notebookScene('money', 33, 3)),
+      ex('e3', 'Do not buy expensive gifts.', '不要买昂贵的礼物。', notebookScene('money', 33, 3)),
     ],
   }),
   notebook({
@@ -270,7 +270,7 @@ export const wordbookMore = [
     pictureZh: '退休',
     scene: notebookScene('time', 37, 0),
     examples: [
-      ex('e1', 'His retirement starts in May.', '他的退休从五月开始。', notebookScene('time', 37, 1)),
+      ex('e1', 'His retirement starts in May.', '他五月开始退休。', notebookScene('time', 37, 1)),
       ex('e2', 'She planned her retirement.', '她计划了自己的退休。', notebookScene('time', 37, 2)),
       ex('e3', 'Retirement gave him free time.', '退休给了他空闲时间。', notebookScene('time', 37, 3)),
     ],
@@ -303,7 +303,7 @@ export const wordbookMore = [
     scene: notebookScene('move', 46, 0),
     examples: [
       ex('e1', 'This time is inconvenient.', '这个时间不方便。', notebookScene('move', 46, 1)),
-      ex('e2', 'The seat is inconvenient.', '这个座位不方便。', notebookScene('move', 46, 2)),
+      ex('e2', 'The seat is inconvenient.', '这个座位用起来不方便。', notebookScene('move', 46, 2)),
       ex('e3', 'Sorry, that is inconvenient.', '抱歉，那样不方便。', notebookScene('move', 46, 3)),
     ],
   }),
@@ -319,7 +319,7 @@ export const wordbookMore = [
     scene: notebookScene('food', 5, 0),
     examples: [
       ex('e1', 'I like this type of cuisine.', '我喜欢这种菜系。', notebookScene('food', 5, 1)),
-      ex('e2', 'That type of cuisine is spicy.', '那种菜系是辣的。', notebookScene('food', 5, 2)),
+      ex('e2', 'That type of cuisine is spicy.', '那种菜系偏辣。', notebookScene('food', 5, 2)),
       ex('e3', 'Try a new type of cuisine.', '试试一种新菜系。', notebookScene('food', 5, 3)),
     ],
   }),
@@ -334,7 +334,7 @@ export const wordbookMore = [
     scene: notebookScene('sound', 22, 0),
     examples: [
       ex('e1', 'She has a strong accent.', '她的口音很重。', notebookScene('sound', 22, 1)),
-      ex('e2', 'I like his soft accent.', '我喜欢他轻轻的口音。', notebookScene('sound', 22, 2)),
+      ex('e2', 'I like his soft accent.', '我喜欢他柔和的口音。', notebookScene('sound', 22, 2)),
       ex('e3', 'His accent is easy to hear.', '他的口音很容易听出来。', notebookScene('sound', 22, 3)),
     ],
   }),
@@ -364,7 +364,7 @@ export const wordbookMore = [
     scene: notebookScene('rule', 26, 0),
     examples: [
       ex('e1', 'This place is sacred.', '这个地方是神圣的。', notebookScene('rule', 26, 1)),
-      ex('e2', 'They keep a sacred day.', '他们守着一个神圣的日子。', notebookScene('rule', 26, 2)),
+      ex('e2', 'They keep one sacred day.', '他们守着一个神圣的日子。', notebookScene('rule', 26, 2)),
       ex('e3', 'The book is sacred here.', '这本书在这里是神圣的。', notebookScene('rule', 26, 3)),
     ],
   }),
@@ -378,7 +378,7 @@ export const wordbookMore = [
     pictureZh: '失败',
     scene: notebookScene('rule', 44, 0),
     examples: [
-      ex('e1', 'The plan ended in failure.', '这个计划以失败结束。', notebookScene('rule', 44, 1)),
+      ex('e1', 'The plan ended in failure.', '这个计划以失败告终。', notebookScene('rule', 44, 1)),
       ex('e2', 'Failure taught him patience.', '失败教会了他耐心。', notebookScene('rule', 44, 2)),
       ex('e3', 'Do not fear one failure.', '不要害怕一次失败。', notebookScene('rule', 44, 3)),
     ],
@@ -395,7 +395,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'The Communist Party met today.', '共产党今天开会了。', notebookScene('people', 46, 1)),
       ex('e2', 'He read about the Communist Party.', '他读到了关于共产党的内容。', notebookScene('people', 46, 2)),
-      ex('e3', 'The Communist Party has members.', '共产党有党员。', notebookScene('people', 46, 3)),
+      ex('e3', 'The Communist Party has many members.', '共产党有很多党员。', notebookScene('people', 46, 3)),
     ],
   }),
   notebook({
@@ -408,7 +408,7 @@ export const wordbookMore = [
     pictureZh: '外国人',
     scene: notebookScene('people', 26, 0),
     examples: [
-      ex('e1', 'Many foreigners visit here.', '很多外国人来这里。', notebookScene('people', 26, 1)),
+      ex('e1', 'Many foreigners visit here.', '很多外国人来这里参观。', notebookScene('people', 26, 1)),
       ex('e2', 'The foreigners asked for help.', '那些外国人请求帮助。', notebookScene('people', 26, 2)),
       ex('e3', 'She teaches foreigners English.', '她教外国人英语。', notebookScene('people', 26, 3)),
     ],
@@ -423,9 +423,9 @@ export const wordbookMore = [
     pictureZh: '审计；查账',
     scene: notebookScene('book', 35, 0),
     examples: [
-      ex('e1', 'They audit the accounts yearly.', '他们每年审核账目。', notebookScene('book', 35, 1)),
-      ex('e2', 'The audit starts on Monday.', '审核星期一开始。', notebookScene('book', 35, 2)),
-      ex('e3', 'Please audit these numbers.', '请审核这些数字。', notebookScene('book', 35, 3)),
+      ex('e1', 'They audit the accounts yearly.', '他们每年审计账目。', notebookScene('book', 35, 1)),
+      ex('e2', 'The audit starts on Monday.', '审计星期一开始。', notebookScene('book', 35, 2)),
+      ex('e3', 'Please audit these numbers.', '请审计这些数字。', notebookScene('book', 35, 3)),
     ],
   }),
   notebook({
@@ -438,9 +438,9 @@ export const wordbookMore = [
     pictureZh: '改善；提高',
     scene: notebookScene('move', 20, 0),
     examples: [
-      ex('e1', 'I want to improve my English.', '我想改善我的英语。', notebookScene('move', 20, 1)),
-      ex('e2', 'Practice can improve memory.', '练习可以改善记忆。', notebookScene('move', 20, 2)),
-      ex('e3', 'We improve the plan today.', '我们今天改善这个计划。', notebookScene('move', 20, 3)),
+      ex('e1', 'I want to improve my English.', '我想提高我的英语。', notebookScene('move', 20, 1)),
+      ex('e2', 'Practice can improve memory.', '练习可以提高记忆力。', notebookScene('move', 20, 2)),
+      ex('e3', 'We improve the plan today.', '我们今天改进这个计划。', notebookScene('move', 20, 3)),
     ],
   }),
   notebook({
@@ -455,7 +455,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'I envy her calm voice.', '我羡慕她平静的声音。', notebookScene('feeling', 0, 1)),
       ex('e2', 'Do not envy their luck.', '不要羡慕他们的运气。', notebookScene('feeling', 0, 2)),
-      ex('e3', 'He felt envy at the news.', '听到消息他感到羡慕。', notebookScene('feeling', 0, 3)),
+      ex('e3', 'He felt envy at the news.', '听到这个消息他感到嫉妒。', notebookScene('feeling', 0, 3)),
     ],
   }),
   notebook({
@@ -468,9 +468,9 @@ export const wordbookMore = [
     pictureZh: '吃饱的；塞满的',
     scene: notebookScene('food', 3, 0),
     examples: [
-      ex('e1', 'I am stuffed after dinner.', '晚饭后我饱了。', notebookScene('food', 3, 1)),
+      ex('e1', 'I am stuffed after dinner.', '晚饭后我吃撑了。', notebookScene('food', 3, 1)),
       ex('e2', 'The bag is stuffed full.', '袋子塞得满满的。', notebookScene('food', 3, 2)),
-      ex('e3', 'We felt stuffed and happy.', '我们又饱又高兴。', notebookScene('food', 3, 3)),
+      ex('e3', 'We felt stuffed and happy.', '我们吃撑了，也很高兴。', notebookScene('food', 3, 3)),
     ],
   }),
   notebook({
@@ -485,7 +485,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Do not be lazy today.', '今天不要偷懒。', notebookScene('feeling', 48, 1)),
       ex('e2', 'The lazy cat stayed inside.', '那只懒猫待在屋里。', notebookScene('feeling', 48, 2)),
-      ex('e3', 'He felt lazy this morning.', '他今天早上觉得懒。', notebookScene('feeling', 48, 3)),
+      ex('e3', 'He felt lazy this morning.', '他今天早上觉得懒洋洋的。', notebookScene('feeling', 48, 3)),
     ],
   }),
   notebook({
@@ -494,11 +494,11 @@ export const wordbookMore = [
     en: 'rest',
     pos: 'verb',
     showScene: true,
-    cardZh: '休息；其余部分',
-    pictureZh: '休息；其余部分',
+    cardZh: '休息',
+    pictureZh: '休息',
     scene: notebookScene('body', 46, 0),
     examples: [
-      ex('e1', 'You need a short rest.', '你需要短暂休息。', notebookScene('body', 46, 1)),
+      ex('e1', 'You need a short rest.', '你需要短暂的休息。', notebookScene('body', 46, 1)),
       ex('e2', 'We rest after the walk.', '走完以后我们休息。', notebookScene('body', 46, 2)),
       ex('e3', 'Please rest for ten minutes.', '请休息十分钟。', notebookScene('body', 46, 3)),
     ],
@@ -530,7 +530,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'I want to be a part of it.', '我想成为它的一部分。', notebookScene('people', 33, 1)),
       ex('e2', 'She is a part of the team.', '她是团队的一部分。', notebookScene('people', 33, 2)),
-      ex('e3', 'Be a part of the plan.', '成为这个计划的一部分。', notebookScene('people', 33, 3)),
+      ex('e3', 'Be a part of the plan.', '请成为这个计划的一部分。', notebookScene('people', 33, 3)),
     ],
   }),
   notebook({
@@ -544,7 +544,7 @@ export const wordbookMore = [
     focus: true,
     scene: notebookScene('home', 42, 0),
     examples: [
-      ex('e1', 'We rented a small room.', '我们租了一间小屋。', notebookScene('home', 42, 1)),
+      ex('e1', 'We rented a small room.', '我们租了一间小房间。', notebookScene('home', 42, 1)),
       ex('e2', 'He rented a bike yesterday.', '他昨天租了一辆自行车。', notebookScene('home', 42, 2)),
       ex('e3', 'The rented car is blue.', '那辆租来的车是蓝色的。', notebookScene('home', 42, 3)),
     ],
@@ -576,7 +576,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Eat sweets in moderation.', '甜食要吃得适度。', notebookScene('rule', 24, 1)),
       ex('e2', 'Moderation keeps him healthy.', '适度让他保持健康。', notebookScene('rule', 24, 2)),
-      ex('e3', 'Please speak with moderation.', '请说话适度一点。', notebookScene('rule', 24, 3)),
+      ex('e3', 'Please speak with moderation.', '请说话有分寸。', notebookScene('rule', 24, 3)),
     ],
   }),
   notebook({
@@ -619,8 +619,8 @@ export const wordbookMore = [
     pictureZh: '堂食',
     scene: notebookScene('food', 26, 0),
     examples: [
-      ex('e1', 'We will dine in tonight.', '我们今晚堂食。', notebookScene('food', 26, 1)),
-      ex('e2', 'They dine in on Sundays.', '他们星期天堂食。', notebookScene('food', 26, 2)),
+      ex('e1', 'We will dine in tonight.', '我们今晚在店里吃。', notebookScene('food', 26, 1)),
+      ex('e2', 'They dine in on Sundays.', '他们星期天在店里吃。', notebookScene('food', 26, 2)),
       ex('e3', 'Let us dine in here.', '我们在这里堂食吧。', notebookScene('food', 26, 3)),
     ],
   }),
@@ -634,7 +634,7 @@ export const wordbookMore = [
     pictureZh: '外卖；带走',
     scene: notebookScene('food', 0, 0),
     examples: [
-      ex('e1', 'Please take away the noodles.', '这份面请做成外卖。', notebookScene('food', 0, 1)),
+      ex('e1', 'Can we take away the noodles?', '这份面可以打包吗？', notebookScene('food', 0, 1)),
       ex('e2', 'We take away our dinner.', '我们把晚饭打包带走。', notebookScene('food', 0, 2)),
       ex('e3', 'They take away hot soup.', '他们把热汤打包带走。', notebookScene('food', 0, 3)),
     ],
@@ -651,7 +651,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'His weight is going down.', '他的体重在下降。', notebookScene('body', 48, 1)),
       ex('e2', 'Check your weight weekly.', '每周看一下体重。', notebookScene('body', 48, 2)),
-      ex('e3', 'The bag has little weight.', '这个包没什么重量。', notebookScene('body', 48, 3)),
+      ex('e3', 'The bag has little weight.', '这个包很轻。', notebookScene('body', 48, 3)),
     ],
   }),
   notebook({
@@ -664,9 +664,9 @@ export const wordbookMore = [
     pictureZh: '否则；不然',
     scene: notebookScene('rule', 36, 0),
     examples: [
-      ex('e1', 'Hurry, otherwise we wait.', '快点，否则我们就要等。', notebookScene('rule', 36, 1)),
-      ex('e2', 'Leave now, otherwise stay.', '现在就走，否则就留下。', notebookScene('rule', 36, 2)),
-      ex('e3', 'Write it, otherwise forget.', '写下来，否则你会忘掉。', notebookScene('rule', 36, 3)),
+      ex('e1', 'Hurry, otherwise we are late.', '快点，否则我们会迟到。', notebookScene('rule', 36, 1)),
+      ex('e2', 'Leave now, otherwise stay here.', '现在就走，否则就留在这里。', notebookScene('rule', 36, 2)),
+      ex('e3', 'Write it, otherwise you will forget.', '写下来，否则你会忘掉。', notebookScene('rule', 36, 3)),
     ],
   }),
   notebook({
@@ -710,7 +710,7 @@ export const wordbookMore = [
     pictureZh: '合法地',
     scene: notebookScene('rule', 46, 0),
     examples: [
-      ex('e1', 'They acted legally.', '他们做得合法。', notebookScene('rule', 46, 1)),
+      ex('e1', 'They acted legally.', '他们的行为是合法的。', notebookScene('rule', 46, 1)),
       ex('e2', 'The shop is legally open.', '这家店合法营业。', notebookScene('rule', 46, 2)),
       ex('e3', 'He legally owns the car.', '他合法拥有这辆车。', notebookScene('rule', 46, 3)),
     ],
@@ -862,7 +862,7 @@ export const wordbookMore = [
     scene: notebookScene('people', 18, 0),
     examples: [
       ex('e1', 'They are descendants of the dragon.', '他们是龙的传人。', notebookScene('people', 18, 1)),
-      ex('e2', 'The story names descendants of the dragon.', '故事里写到龙的传人。', notebookScene('people', 18, 2)),
+      ex('e2', 'The story mentions descendants of the dragon.', '故事里提到了龙的传人。', notebookScene('people', 18, 2)),
       ex('e3', 'Descendants of the dragon remember it.', '龙的传人记得这件事。', notebookScene('people', 18, 3)),
     ],
   }),
@@ -937,7 +937,7 @@ export const wordbookMore = [
     scene: notebookScene('sound', 12, 0),
     examples: [
       ex('e1', 'The street is noisy.', '这条街很吵。', notebookScene('sound', 12, 1)),
-      ex('e2', 'A noisy room hurts focus.', '吵闹的房间让人难集中。', notebookScene('sound', 12, 2)),
+      ex('e2', 'A noisy room hurts my focus.', '吵闹的房间让人难以集中注意力。', notebookScene('sound', 12, 2)),
       ex('e3', 'The noisy kids ran outside.', '吵闹的孩子们跑到外面。', notebookScene('sound', 12, 3)),
     ],
   }),
@@ -951,9 +951,9 @@ export const wordbookMore = [
     pictureZh: '雾霾；薄雾',
     scene: notebookScene('weather', 24, 0),
     examples: [
-      ex('e1', 'The city is under haze.', '城市笼罩在雾霾里。', notebookScene('weather', 24, 1)),
+      ex('e1', 'The city is under a haze.', '城市笼罩在雾霾里。', notebookScene('weather', 24, 1)),
       ex('e2', 'Haze covered the hills.', '雾霾盖住了山。', notebookScene('weather', 24, 2)),
-      ex('e3', 'We stayed in because of haze.', '因为雾霾我们待在屋里。', notebookScene('weather', 24, 3)),
+      ex('e3', 'We stayed in because of the haze.', '因为雾霾我们待在屋里。', notebookScene('weather', 24, 3)),
     ],
   }),
   notebook({
@@ -967,7 +967,7 @@ export const wordbookMore = [
     note: 'spent 是 spend 的过去式，意思是花费了。',
     scene: notebookScene('time', 4, 0),
     examples: [
-      ex('e1', 'I spent the whole day out.', '我在外面花了一整天。', notebookScene('time', 4, 1)),
+      ex('e1', 'I spent the whole day out.', '我在外面过了一整天。', notebookScene('time', 4, 1)),
       ex('e2', 'She spent money on books.', '她把钱花在书上。', notebookScene('time', 4, 2)),
       ex('e3', 'We spent an hour waiting.', '我们花了一个小时等待。', notebookScene('time', 4, 3)),
     ],
@@ -1042,7 +1042,7 @@ export const wordbookMore = [
     pictureZh: '雇用；租用',
     scene: notebookScene('work', 24, 0),
     examples: [
-      ex('e1', 'They want to hire you.', '他们想雇佣你。', notebookScene('work', 24, 1)),
+      ex('e1', 'They want to hire you.', '他们想雇用你。', notebookScene('work', 24, 1)),
       ex('e2', 'We hire a car tomorrow.', '我们明天租一辆车。', notebookScene('work', 24, 2)),
       ex('e3', 'The shop will hire help.', '这家店要雇帮手。', notebookScene('work', 24, 3)),
     ],
@@ -1060,7 +1060,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Please hook up the cable.', '请把这根线接上。', notebookScene('talk', 7, 1)),
       ex('e2', 'Hook up the new screen.', '把新屏幕接上。', notebookScene('talk', 7, 2)),
-      ex('e3', 'They hook up after work.', '他们下班后约了见面。', notebookScene('talk', 7, 3)),
+      ex('e3', 'They hook up after work.', '他们下班后约见面。', notebookScene('talk', 7, 3)),
     ],
   }),
   notebook({
@@ -1133,9 +1133,9 @@ export const wordbookMore = [
     pictureZh: '一对；几个',
     scene: notebookScene('people', 48, 0),
     examples: [
-      ex('e1', 'A couple sat by the window.', '一对夫妇坐在窗边。', notebookScene('people', 48, 1)),
+      ex('e1', 'A couple sat by the window.', '一对情侣坐在窗边。', notebookScene('people', 48, 1)),
       ex('e2', 'I need a couple of days.', '我需要几天时间。', notebookScene('people', 48, 2)),
-      ex('e3', 'The couple walked home.', '那对夫妇走回家了。', notebookScene('people', 48, 3)),
+      ex('e3', 'The couple walked home.', '那对情侣走回家了。', notebookScene('people', 48, 3)),
     ],
   }),
   notebook({
@@ -1148,7 +1148,7 @@ export const wordbookMore = [
     pictureZh: '赌场',
     scene: notebookScene('place', 37, 0),
     examples: [
-      ex('e1', 'The casino closes at midnight.', '赌场半夜关门。', notebookScene('place', 37, 1)),
+      ex('e1', 'The casino closes at midnight.', '赌场午夜关门。', notebookScene('place', 37, 1)),
       ex('e2', 'They walked past the casino.', '他们走过那家赌场。', notebookScene('place', 37, 2)),
       ex('e3', 'That casino is very bright.', '那家赌场灯很亮。', notebookScene('place', 37, 3)),
     ],
@@ -1210,7 +1210,7 @@ export const wordbookMore = [
     scene: notebookScene('people', 48, 0),
     examples: [
       ex('e1', 'His behavior was polite.', '他的行为很有礼貌。', notebookScene('people', 48, 1)),
-      ex('e2', 'Watch the child\\\'s behavior.', '注意这个孩子的行为。', notebookScene('people', 48, 2)),
+      ex('e2', 'Watch the child\'s behavior.', '注意这个孩子的行为。', notebookScene('people', 48, 2)),
       ex('e3', 'Good behavior matters here.', '在这里良好的行为很重要。', notebookScene('people', 48, 3)),
     ],
   }),
@@ -1224,9 +1224,9 @@ export const wordbookMore = [
     pictureZh: '使恼怒；使生气',
     scene: notebookScene('feeling', 14, 0),
     examples: [
-      ex('e1', 'The noise annoys me.', '噪音让我生气。', notebookScene('feeling', 14, 1)),
-      ex('e2', 'Waiting annoys the guests.', '等待让客人生气。', notebookScene('feeling', 14, 2)),
-      ex('e3', 'His joke annoys her.', '他的玩笑让她生气。', notebookScene('feeling', 14, 3)),
+      ex('e1', 'The noise annoys me.', '噪音让我烦。', notebookScene('feeling', 14, 1)),
+      ex('e2', 'Waiting annoys the guests.', '等待让客人烦躁。', notebookScene('feeling', 14, 2)),
+      ex('e3', 'His joke annoys her.', '他的玩笑让她恼火。', notebookScene('feeling', 14, 3)),
     ],
   }),
   notebook({
@@ -1250,8 +1250,8 @@ export const wordbookMore = [
     en: 'nervous',
     pos: 'adjective',
     showScene: true,
-    cardZh: '紧张的；神经的',
-    pictureZh: '紧张的；神经的',
+    cardZh: '紧张的',
+    pictureZh: '紧张的',
     focus: true,
     scene: notebookScene('feeling', 36, 0),
     examples: [
@@ -1286,7 +1286,7 @@ export const wordbookMore = [
     scene: notebookScene('rule', 0, 0),
     examples: [
       ex('e1', 'The result is not fair.', '这个结果不公平。', notebookScene('rule', 0, 1)),
-      ex('e2', 'It is not fair to wait.', '这样等不公平。', notebookScene('rule', 0, 2)),
+      ex('e2', 'It is not fair to wait.', '让人这样等不公平。', notebookScene('rule', 0, 2)),
       ex('e3', 'They said it was not fair.', '他们说这不公平。', notebookScene('rule', 0, 3)),
     ],
   }),
@@ -1300,9 +1300,9 @@ export const wordbookMore = [
     pictureZh: '父权制',
     scene: notebookScene('people', 29, 0),
     examples: [
-      ex('e1', 'The book discusses patriarchy.', '这本书讨论父权。', notebookScene('people', 29, 1)),
-      ex('e2', 'Patriarchy shapes some rules.', '父权影响一些规则。', notebookScene('people', 29, 2)),
-      ex('e3', 'They studied patriarchy.', '他们研究了父权。', notebookScene('people', 29, 3)),
+      ex('e1', 'The book discusses patriarchy.', '这本书讨论父权制。', notebookScene('people', 29, 1)),
+      ex('e2', 'Patriarchy shapes some rules.', '父权制影响一些规则。', notebookScene('people', 29, 2)),
+      ex('e3', 'They studied patriarchy.', '他们研究了父权制。', notebookScene('people', 29, 3)),
     ],
   }),
   notebook({
@@ -1379,7 +1379,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'The card gives privileges.', '这张卡带来特权。', notebookScene('rule', 32, 1)),
       ex('e2', 'They lost their privileges.', '他们失去了特权。', notebookScene('rule', 32, 2)),
-      ex('e3', 'New privileges start today.', '新的特权今天开始。', notebookScene('rule', 32, 3)),
+      ex('e3', 'New privileges start today.', '新特权今天生效。', notebookScene('rule', 32, 3)),
     ],
   }),
   notebook({
@@ -1422,7 +1422,7 @@ export const wordbookMore = [
     pictureZh: '千克；公斤',
     scene: notebookScene('body', 4, 0),
     examples: [
-      ex('e1', 'The bag is one kilogram.', '这个包是一公斤。', notebookScene('body', 4, 1)),
+      ex('e1', 'The bag is one kilogram.', '这个包重一公斤。', notebookScene('body', 4, 1)),
       ex('e2', 'Add a kilogram of rice.', '加一公斤米。', notebookScene('body', 4, 2)),
       ex('e3', 'It weighs two kilograms.', '它重两公斤。', notebookScene('body', 4, 3)),
     ],
@@ -1498,8 +1498,8 @@ export const wordbookMore = [
     scene: notebookScene('place', 31, 0),
     examples: [
       ex('e1', 'The sky looked like heaven.', '天空看起来像天堂。', notebookScene('place', 31, 1)),
-      ex('e2', 'They sang about heaven.', '他们唱到了天堂。', notebookScene('place', 31, 2)),
-      ex('e3', 'Heaven is a quiet idea.', '天堂是一个安静的想象。', notebookScene('place', 31, 3)),
+      ex('e2', 'They sang about heaven.', '他们歌唱天堂。', notebookScene('place', 31, 2)),
+      ex('e3', 'Heaven is a peaceful place.', '天堂是一个安宁的地方。', notebookScene('place', 31, 3)),
     ],
   }),
   notebook({
@@ -1513,7 +1513,7 @@ export const wordbookMore = [
     focus: true,
     scene: notebookScene('book', 7, 0),
     examples: [
-      ex('e1', 'She studies world religion.', '她学习世界宗教。', notebookScene('book', 7, 1)),
+      ex('e1', 'She studies world religions.', '她学习世界宗教。', notebookScene('book', 7, 1)),
       ex('e2', 'Religion matters to them.', '宗教对他们很重要。', notebookScene('book', 7, 2)),
       ex('e3', 'The class discussed religion.', '课上讨论了宗教。', notebookScene('book', 7, 3)),
     ],
@@ -1532,7 +1532,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'She said she was a virgin.', '她说自己是处女。', notebookScene('people', 5, 1)),
       ex('e2', 'The story is about a virgin.', '这个故事讲的是一位处女。', notebookScene('people', 5, 2)),
-      ex('e3', 'Virgin snow covered the hill.', '洁白的雪覆盖了山坡。', notebookScene('people', 5, 3)),
+      ex('e3', 'Virgin snow covered the hill.', '未踩过的雪覆盖了山坡。', notebookScene('people', 5, 3)),
     ],
   }),
   notebook({
@@ -1563,8 +1563,8 @@ export const wordbookMore = [
     scene: notebookScene('rule', 44, 0),
     examples: [
       ex('e1', 'Follow the rule strictly.', '严格地遵守规则。', notebookScene('rule', 44, 1)),
-      ex('e2', 'The door is strictly closed.', '这扇门被严格关上。', notebookScene('rule', 44, 2)),
-      ex('e3', 'Speak strictly and clearly.', '说话要严格而清楚。', notebookScene('rule', 44, 3)),
+      ex('e2', 'Keep the door strictly closed.', '这扇门必须严格关着。', notebookScene('rule', 44, 2)),
+      ex('e3', 'The teacher speaks strictly.', '老师说话很严格。', notebookScene('rule', 44, 3)),
     ],
   }),
   notebook({
@@ -1639,9 +1639,9 @@ export const wordbookMore = [
     pictureZh: '悲剧结局',
     scene: notebookScene('book', 8, 0),
     examples: [
-      ex('e1', 'The film has a tragic ending.', '这部电影有悲惨的结局。', notebookScene('book', 8, 1)),
-      ex('e2', 'Nobody wanted a tragic ending.', '没有人想要悲惨的结局。', notebookScene('book', 8, 2)),
-      ex('e3', 'The story avoids a tragic ending.', '这个故事避开了悲惨的结局。', notebookScene('book', 8, 3)),
+      ex('e1', 'The film has a tragic ending.', '这部电影是悲剧结局。', notebookScene('book', 8, 1)),
+      ex('e2', 'Nobody wanted a tragic ending.', '没有人想要悲剧结局。', notebookScene('book', 8, 2)),
+      ex('e3', 'The story avoids a tragic ending.', '这个故事避开了悲剧结局。', notebookScene('book', 8, 3)),
     ],
   }),
   notebook({
@@ -1654,8 +1654,8 @@ export const wordbookMore = [
     pictureZh: '火山喷发',
     scene: notebookScene('place', 28, 0),
     examples: [
-      ex('e1', 'The volcanic eruption stopped.', '火山喷发停了。', notebookScene('place', 28, 1)),
-      ex('e2', 'News showed a volcanic eruption.', '新闻播出了火山喷发。', notebookScene('place', 28, 2)),
+      ex('e1', 'The volcanic eruption stopped.', '火山喷发停止了。', notebookScene('place', 28, 1)),
+      ex('e2', 'News showed a volcanic eruption.', '新闻报道了一次火山喷发。', notebookScene('place', 28, 2)),
       ex('e3', 'A volcanic eruption is dangerous.', '火山喷发很危险。', notebookScene('place', 28, 3)),
     ],
   }),
@@ -1685,7 +1685,7 @@ export const wordbookMore = [
     note: '笔记本上写成了 farway。正确拼写是 faraway，中间有 a。',
     scene: notebookScene('travel', 47, 0),
     examples: [
-      ex('e1', 'They live in a faraway town.', '他们住在一个遥远的镇子。', notebookScene('travel', 47, 1)),
+      ex('e1', 'They live in a faraway town.', '他们住在一个遥远的镇子上。', notebookScene('travel', 47, 1)),
       ex('e2', 'A faraway light appeared.', '远处出现了一点光。', notebookScene('travel', 47, 2)),
       ex('e3', 'The faraway hills are blue.', '遥远的山是蓝色的。', notebookScene('travel', 47, 3)),
     ],
@@ -1700,8 +1700,8 @@ export const wordbookMore = [
     pictureZh: '关系；恋爱关系',
     scene: notebookScene('people', 48, 0),
     examples: [
-      ex('e1', 'Their relationship is close.', '他们的关系很近。', notebookScene('people', 48, 1)),
-      ex('e2', 'Trust builds a relationship.', '信任建立关系。', notebookScene('people', 48, 2)),
+      ex('e1', 'Their relationship is close.', '他们的关系很亲密。', notebookScene('people', 48, 1)),
+      ex('e2', 'Trust builds a relationship.', '信任能建立一段关系。', notebookScene('people', 48, 2)),
       ex('e3', 'We value this relationship.', '我们珍惜这段关系。', notebookScene('people', 48, 3)),
     ],
   }),
@@ -1711,8 +1711,8 @@ export const wordbookMore = [
     en: 'current',
     pos: 'adjective',
     showScene: true,
-    cardZh: '当前的；水流',
-    pictureZh: '当前的；水流',
+    cardZh: '当前的',
+    pictureZh: '当前的',
     focus: true,
     scene: notebookScene('time', 21, 0),
     examples: [
@@ -1732,7 +1732,7 @@ export const wordbookMore = [
     note: '笔记本上写成了 belonging。表示财物时要用复数 belongings。',
     scene: notebookScene('home', 14, 0),
     examples: [
-      ex('e1', 'Pack your belongings now.', '现在收拾你的财物。', notebookScene('home', 14, 1)),
+      ex('e1', 'Pack your belongings now.', '现在收拾你的物品。', notebookScene('home', 14, 1)),
       ex('e2', 'Her belongings are in the bag.', '她的物品在包里。', notebookScene('home', 14, 2)),
       ex('e3', 'Please watch my belongings.', '请照看我的物品。', notebookScene('home', 14, 3)),
     ],
@@ -1749,7 +1749,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Honesty matters in friendship.', '诚实在友谊里很重要。', notebookScene('talk', 28, 1)),
       ex('e2', 'I value her honesty.', '我看重她的诚实。', notebookScene('talk', 28, 2)),
-      ex('e3', 'Honesty makes trust grow.', '诚实让信任生长。', notebookScene('talk', 28, 3)),
+      ex('e3', 'Honesty makes trust grow.', '诚实让信任增长。', notebookScene('talk', 28, 3)),
     ],
   }),
   notebook({
@@ -1779,8 +1779,8 @@ export const wordbookMore = [
     scene: notebookScene('time', 25, 0),
     examples: [
       ex('e1', 'I have been to Beijing.', '我去过北京。', notebookScene('time', 25, 1)),
-      ex('e2', 'I haven\\\'t been there.', '我没去过那里。', notebookScene('time', 25, 2)),
-      ex('e3', 'Have you been busy?', '你一直很忙吗？', notebookScene('time', 25, 3)),
+      ex('e2', 'I haven\'t been there.', '我没去过那里。', notebookScene('time', 25, 2)),
+      ex('e3', 'Have you been busy?', '你最近忙吗？', notebookScene('time', 25, 3)),
     ],
   }),
   notebook({
@@ -1855,7 +1855,7 @@ export const wordbookMore = [
     pictureZh: '同事',
     scene: notebookScene('work', 45, 0),
     examples: [
-      ex('e1', 'My colleague is helpful.', '我的同事很帮忙。', notebookScene('work', 45, 1)),
+      ex('e1', 'My colleague is helpful.', '我的同事很乐于助人。', notebookScene('work', 45, 1)),
       ex('e2', 'Ask a colleague for advice.', '向同事问问建议。', notebookScene('work', 45, 2)),
       ex('e3', 'Her colleague called today.', '她的同事今天打电话来。', notebookScene('work', 45, 3)),
     ],
@@ -1873,7 +1873,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Do not insult your friend.', '不要侮辱你的朋友。', notebookScene('talk', 11, 1)),
       ex('e2', 'His words were an insult.', '他的话是一种侮辱。', notebookScene('talk', 11, 2)),
-      ex('e3', 'She insulted him in public.', '她当众辱骂了他。', notebookScene('talk', 11, 3)),
+      ex('e3', 'She insulted him in public.', '她当众侮辱了他。', notebookScene('talk', 11, 3)),
     ],
   }),
   notebook({
@@ -1903,9 +1903,9 @@ export const wordbookMore = [
     pictureZh: '联系；连接',
     scene: notebookScene('talk', 22, 0),
     examples: [
-      ex('e1', 'The connection is weak.', '这个联系很弱。', notebookScene('talk', 22, 1)),
-      ex('e2', 'We lost the connection.', '我们失去了联系。', notebookScene('talk', 22, 2)),
-      ex('e3', 'A good connection helps.', '好的联系有帮助。', notebookScene('talk', 22, 3)),
+      ex('e1', 'The connection is weak.', '这个连接信号很弱。', notebookScene('talk', 22, 1)),
+      ex('e2', 'We lost the connection.', '我们的连接断了。', notebookScene('talk', 22, 2)),
+      ex('e3', 'A good connection helps.', '良好的连接很有帮助。', notebookScene('talk', 22, 3)),
     ],
   }),
   notebook({
@@ -1964,7 +1964,7 @@ export const wordbookMore = [
     pictureZh: '更年长的；更旧的',
     scene: notebookScene('people', 34, 0),
     examples: [
-      ex('e1', 'My brother is older.', '我哥哥年纪更大。', notebookScene('people', 34, 1)),
+      ex('e1', 'My brother is older.', '我的兄弟年纪更大。', notebookScene('people', 34, 1)),
       ex('e2', 'This book is older.', '这本书更旧。', notebookScene('people', 34, 2)),
       ex('e3', 'The older house is quiet.', '那座更旧的房子很安静。', notebookScene('people', 34, 3)),
     ],
@@ -1980,8 +1980,8 @@ export const wordbookMore = [
     scene: notebookScene('rule', 35, 0),
     examples: [
       ex('e1', 'Cheating on a test is wrong.', '考试作弊是不对的。', notebookScene('rule', 35, 1)),
-      ex('e2', 'They talked about cheating.', '他们谈到了背叛。', notebookScene('rule', 35, 2)),
-      ex('e3', 'Cheating breaks trust.', '背叛会破坏信任。', notebookScene('rule', 35, 3)),
+      ex('e2', 'They talked about cheating.', '他们谈到了作弊。', notebookScene('rule', 35, 2)),
+      ex('e3', 'Cheating breaks trust.', '出轨会破坏信任。', notebookScene('rule', 35, 3)),
     ],
   }),
   notebook({
@@ -2070,7 +2070,7 @@ export const wordbookMore = [
     pictureZh: '许多；大量的',
     scene: notebookScene('money', 35, 0),
     examples: [
-      ex('e1', 'We have a lot of time.', '我们有大量时间。', notebookScene('money', 35, 1)),
+      ex('e1', 'We have a lot of time.', '我们有很多时间。', notebookScene('money', 35, 1)),
       ex('e2', 'A lot of people came.', '来了很多人。', notebookScene('money', 35, 2)),
       ex('e3', 'She drinks a lot of water.', '她喝很多水。', notebookScene('money', 35, 3)),
     ],
@@ -2087,7 +2087,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'The class is optional.', '这门课是可选的。', notebookScene('rule', 20, 1)),
       ex('e2', 'Dessert is optional tonight.', '今晚甜点可选。', notebookScene('rule', 20, 2)),
-      ex('e3', 'An optional fee may apply.', '可能会有一笔可选费用。', notebookScene('rule', 20, 3)),
+      ex('e3', 'An optional fee may apply.', '可能会收取一笔可选费用。', notebookScene('rule', 20, 3)),
     ],
   }),
   notebook({
@@ -2103,7 +2103,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'It takes approximately an hour.', '大约需要一个小时。', notebookScene('time', 23, 1)),
       ex('e2', 'Approximately ten people came.', '大约来了十个人。', notebookScene('time', 23, 2)),
-      ex('e3', 'The bag is approximately full.', '袋子大约满了。', notebookScene('time', 23, 3)),
+      ex('e3', 'The bag is approximately full.', '袋子差不多满了。', notebookScene('time', 23, 3)),
     ],
   }),
   notebook({
@@ -2134,7 +2134,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'The child is curious.', '这个孩子很好奇。', notebookScene('feeling', 28, 1)),
       ex('e2', 'I am curious about it.', '我对它感到好奇。', notebookScene('feeling', 28, 2)),
-      ex('e3', 'Curious eyes looked around.', '好奇的眼睛四处看。', notebookScene('feeling', 28, 3)),
+      ex('e3', 'Curious eyes looked around.', '好奇的目光四处张望。', notebookScene('feeling', 28, 3)),
     ],
   }),
   notebook({
@@ -2149,7 +2149,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Please pick up the key.', '请把钥匙捡起来。', notebookScene('move', 13, 1)),
       ex('e2', 'She will pick up the bag.', '她会把包捡起来。', notebookScene('move', 13, 2)),
-      ex('e3', 'Pick up your coat.', '把你的外套捡起来。', notebookScene('move', 13, 3)),
+      ex('e3', 'Pick up your coat.', '把你的外套拿起来。', notebookScene('move', 13, 3)),
     ],
   }),
   notebook({
@@ -2164,7 +2164,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'I would like some tea.', '我想要一点茶。', notebookScene('talk', 5, 1)),
       ex('e2', 'Would you help me?', '你愿意帮我吗？', notebookScene('talk', 5, 2)),
-      ex('e3', 'She would come tomorrow.', '她明天会来。', notebookScene('talk', 5, 3)),
+      ex('e3', 'She would come tomorrow.', '她明天会来的。', notebookScene('talk', 5, 3)),
     ],
   }),
   notebook({
@@ -2209,7 +2209,7 @@ export const wordbookMore = [
     scene: notebookScene('people', 18, 0),
     examples: [
       ex('e1', 'This generation likes phones.', '这一代人喜欢手机。', notebookScene('people', 18, 1)),
-      ex('e2', 'Each generation learns anew.', '每一代人都重新学习。', notebookScene('people', 18, 2)),
+      ex('e2', 'Each generation learns anew.', '每一代人都要重新学习。', notebookScene('people', 18, 2)),
       ex('e3', 'The older generation remembers.', '老一辈人还记得。', notebookScene('people', 18, 3)),
     ],
   }),
@@ -2223,9 +2223,9 @@ export const wordbookMore = [
     pictureZh: '已经',
     scene: notebookScene('time', 38, 0),
     examples: [
-      ex('e1', 'I already finished lunch.', '我已经吃完午饭。', notebookScene('time', 38, 1)),
+      ex('e1', 'I already finished lunch.', '我已经吃完午饭了。', notebookScene('time', 38, 1)),
       ex('e2', 'She is already here.', '她已经在这里了。', notebookScene('time', 38, 2)),
-      ex('e3', 'We already know that.', '我们已经知道那件事。', notebookScene('time', 38, 3)),
+      ex('e3', 'We already know that.', '我们已经知道那件事了。', notebookScene('time', 38, 3)),
     ],
   }),
   notebook({
@@ -2242,7 +2242,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'I speak on behalf of us.', '我代表我们说话。', notebookScene('talk', 34, 1)),
       ex('e2', 'She signed on behalf of him.', '她代表他签了字。', notebookScene('talk', 34, 2)),
-      ex('e3', 'Thanks on behalf of the team.', '代表团队表示感谢。', notebookScene('talk', 34, 3)),
+      ex('e3', 'Thanks on behalf of the team.', '我代表团队表示感谢。', notebookScene('talk', 34, 3)),
     ],
   }),
   notebook({
@@ -2255,7 +2255,7 @@ export const wordbookMore = [
     pictureZh: '我能做到；我能赶上',
     scene: notebookScene('move', 31, 0),
     examples: [
-      ex('e1', 'I can make it today.', '我今天能赶上。', notebookScene('move', 31, 1)),
+      ex('e1', 'I can make it today.', '我今天能赶到。', notebookScene('move', 31, 1)),
       ex('e2', 'Yes, I can make it.', '是的，我能做到。', notebookScene('move', 31, 2)),
       ex('e3', 'I can make it by noon.', '我中午前能赶到。', notebookScene('move', 31, 3)),
     ],
@@ -2271,7 +2271,7 @@ export const wordbookMore = [
     note: 'losing 是 lose 的 -ing 形式。',
     scene: notebookScene('rule', 2, 0),
     examples: [
-      ex('e1', 'Our team is losing.', '我们队正在输。', notebookScene('rule', 2, 1)),
+      ex('e1', 'Our team is losing.', '我们队正在落后。', notebookScene('rule', 2, 1)),
       ex('e2', 'Losing the key upset him.', '弄丢钥匙让他不安。', notebookScene('rule', 2, 2)),
       ex('e3', 'She hates losing games.', '她讨厌输掉比赛。', notebookScene('rule', 2, 3)),
     ],
@@ -2303,7 +2303,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'We talk about the weather.', '我们谈论天气。', notebookScene('talk', 27, 1)),
       ex('e2', 'They talk about that plan.', '他们说起那个计划。', notebookScene('talk', 27, 2)),
-      ex('e3', 'Please talk about your day.', '请说说你的一天。', notebookScene('talk', 27, 3)),
+      ex('e3', 'Please talk about your day.', '请谈谈你的一天。', notebookScene('talk', 27, 3)),
     ],
   }),
 
@@ -2319,7 +2319,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'I saw him recently.', '我最近见过他。', notebookScene('time', 20, 1)),
       ex('e2', 'She recently moved house.', '她最近搬了家。', notebookScene('time', 20, 2)),
-      ex('e3', 'We recently started class.', '我们最近开始上课。', notebookScene('time', 20, 3)),
+      ex('e3', 'We recently started class.', '我们最近开始上课了。', notebookScene('time', 20, 3)),
     ],
   }),
   notebook({
@@ -2334,7 +2334,7 @@ export const wordbookMore = [
     scene: notebookScene('food', 48, 0),
     examples: [
       ex('e1', 'I have drunk some tea.', '我喝过一些茶。', notebookScene('food', 48, 1)),
-      ex('e2', 'He has drunk the soup.', '他喝完了汤。', notebookScene('food', 48, 2)),
+      ex('e2', 'He has drunk the soup.', '他把汤喝完了。', notebookScene('food', 48, 2)),
       ex('e3', 'The drunk man sat down.', '那个喝醉的人坐下了。', notebookScene('food', 48, 3)),
     ],
   }),
@@ -2350,8 +2350,8 @@ export const wordbookMore = [
     scene: notebookScene('book', 45, 0),
     examples: [
       ex('e1', 'She graduated last year.', '她去年毕业了。', notebookScene('book', 45, 1)),
-      ex('e2', 'He graduated from college.', '他大学毕业了。', notebookScene('book', 45, 2)),
-      ex('e3', 'They graduated together.', '他们一起毕业。', notebookScene('book', 45, 3)),
+      ex('e2', 'He graduated from college.', '他从大学毕业了。', notebookScene('book', 45, 2)),
+      ex('e3', 'They graduated together.', '他们一起毕业了。', notebookScene('book', 45, 3)),
     ],
   }),
   notebook({
@@ -2366,7 +2366,7 @@ export const wordbookMore = [
     scene: notebookScene('book', 22, 0),
     examples: [
       ex('e1', 'The university is large.', '这所大学很大。', notebookScene('book', 22, 1)),
-      ex('e2', 'She entered the university.', '她进了大学。', notebookScene('book', 22, 2)),
+      ex('e2', 'She entered the university.', '她进了这所大学。', notebookScene('book', 22, 2)),
       ex('e3', 'Our university has a library.', '我们大学有图书馆。', notebookScene('book', 22, 3)),
     ],
   }),
@@ -2376,12 +2376,12 @@ export const wordbookMore = [
     en: 'flies',
     pos: 'verb',
     showScene: true,
-    cardZh: '飞；苍蝇',
-    pictureZh: '飞；苍蝇',
+    cardZh: '飞；飞逝',
+    pictureZh: '飞；飞逝',
     scene: notebookScene('travel', 31, 0),
     examples: [
-      ex('e1', 'The bird flies away.', '鸟飞走了。', notebookScene('travel', 31, 1)),
-      ex('e2', 'Time flies on holiday.', '假期里时间飞逝。', notebookScene('travel', 31, 2)),
+      ex('e1', 'The bird flies away.', '那只鸟飞走了。', notebookScene('travel', 31, 1)),
+      ex('e2', 'Time flies on holiday.', '假期里时间过得飞快。', notebookScene('travel', 31, 2)),
       ex('e3', 'He flies to Shanghai.', '他飞往上海。', notebookScene('travel', 31, 3)),
     ],
   }),
@@ -2396,7 +2396,7 @@ export const wordbookMore = [
     scene: notebookScene('talk', 21, 0),
     examples: [
       ex('e1', 'She suggested a short rest.', '她建议休息一会儿。', notebookScene('talk', 21, 1)),
-      ex('e2', 'He suggested the blue one.', '他建议选蓝色那个。', notebookScene('talk', 21, 2)),
+      ex('e2', 'He suggested the blue one.', '他建议选蓝色的那个。', notebookScene('talk', 21, 2)),
       ex('e3', 'They suggested meeting later.', '他们建议晚点见面。', notebookScene('talk', 21, 3)),
     ],
   }),
@@ -2413,7 +2413,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'I am memorizing new words.', '我正在背新单词。', notebookScene('book', 39, 1)),
       ex('e2', 'She is memorizing the poem.', '她正在背这首诗。', notebookScene('book', 39, 2)),
-      ex('e3', 'Memorizing takes practice.', '记忆需要练习。', notebookScene('book', 39, 3)),
+      ex('e3', 'Memorizing takes practice.', '熟记需要练习。', notebookScene('book', 39, 3)),
     ],
   }),
   notebook({
@@ -2429,7 +2429,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'The game has many levels.', '这个游戏有很多关卡。', notebookScene('rule', 1, 1)),
       ex('e2', 'Water levels are rising.', '水位在上升。', notebookScene('rule', 1, 2)),
-      ex('e3', 'Two levels are enough.', '两层就够了。', notebookScene('rule', 1, 3)),
+      ex('e3', 'Two levels are enough.', '两个级别就够了。', notebookScene('rule', 1, 3)),
     ],
   }),
   notebook({
@@ -2443,7 +2443,7 @@ export const wordbookMore = [
     scene: notebookScene('money', 48, 0),
     examples: [
       ex('e1', 'The total is twenty yuan.', '合计是二十元。', notebookScene('money', 48, 1)),
-      ex('e2', 'Add them for the total.', '把它们加起来得到合计。', notebookScene('money', 48, 2)),
+      ex('e2', 'Add them for the total.', '把它们加起来就是合计。', notebookScene('money', 48, 2)),
       ex('e3', 'Please check the total.', '请核对合计。', notebookScene('money', 48, 3)),
     ],
   }),
@@ -2458,8 +2458,8 @@ export const wordbookMore = [
     scene: notebookScene('party', 6, 0),
     examples: [
       ex('e1', 'Music is good entertainment.', '音乐是很好的娱乐。', notebookScene('party', 6, 1)),
-      ex('e2', 'The town needs entertainment.', '这个镇子需要娱乐。', notebookScene('party', 6, 2)),
-      ex('e3', 'We paid for entertainment.', '我们为娱乐付了钱。', notebookScene('party', 6, 3)),
+      ex('e2', 'The town needs entertainment.', '这个镇子需要娱乐活动。', notebookScene('party', 6, 2)),
+      ex('e3', 'We paid for entertainment.', '我们为娱乐活动付了钱。', notebookScene('party', 6, 3)),
     ],
   }),
   notebook({
@@ -2488,7 +2488,7 @@ export const wordbookMore = [
     scene: notebookScene('book', 42, 0),
     examples: [
       ex('e1', 'I am a beginner.', '我是初学者。', notebookScene('book', 42, 1)),
-      ex('e2', 'This book helps beginners.', '这本书帮助初学者。', notebookScene('book', 42, 2)),
+      ex('e2', 'This book helps beginners.', '这本书对初学者有帮助。', notebookScene('book', 42, 2)),
       ex('e3', 'Every beginner needs time.', '每个初学者都需要时间。', notebookScene('book', 42, 3)),
     ],
   }),
@@ -2504,7 +2504,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'They travel every summer.', '他们每年夏天旅行。', notebookScene('travel', 4, 1)),
       ex('e2', 'I travel by train.', '我坐火车旅行。', notebookScene('travel', 4, 2)),
-      ex('e3', 'Travel teaches patience.', '旅行教会人耐心。', notebookScene('travel', 4, 3)),
+      ex('e3', 'Travel teaches patience.', '旅行能教会人耐心。', notebookScene('travel', 4, 3)),
     ],
   }),
   notebook({
@@ -2519,7 +2519,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Her major is history.', '她的专业是历史。', notebookScene('book', 37, 1)),
       ex('e2', 'He chose a science major.', '他选了理科专业。', notebookScene('book', 37, 2)),
-      ex('e3', 'This is a major problem.', '这是一个主要问题。', notebookScene('book', 37, 3)),
+      ex('e3', 'This is a major problem.', '这是一个主要的问题。', notebookScene('book', 37, 3)),
     ],
   }),
   notebook({
@@ -2548,7 +2548,7 @@ export const wordbookMore = [
     focus: true,
     scene: notebookScene('time', 0, 0),
     examples: [
-      ex('e1', 'October is cooler now.', '十月现在更凉了。', notebookScene('time', 0, 1)),
+      ex('e1', 'October is cooler now.', '十月现在更凉快了。', notebookScene('time', 0, 1)),
       ex('e2', 'The trip starts in October.', '旅行十月开始。', notebookScene('time', 0, 2)),
       ex('e3', 'Her birthday is in October.', '她的生日在十月。', notebookScene('time', 0, 3)),
     ],
@@ -2566,7 +2566,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'The temperature is falling.', '温度在下降。', notebookScene('weather', 48, 1)),
       ex('e2', 'Check the temperature.', '看一下温度。', notebookScene('weather', 48, 2)),
-      ex('e3', 'High temperature feels hot.', '高温让人觉得热。', notebookScene('weather', 48, 3)),
+      ex('e3', 'High temperature feels hot.', '温度高的时候会觉得热。', notebookScene('weather', 48, 3)),
     ],
   }),
   notebook({
@@ -2580,8 +2580,8 @@ export const wordbookMore = [
     scene: notebookScene('feeling', 46, 0),
     examples: [
       ex('e1', 'The movie is scary.', '这部电影很可怕。', notebookScene('feeling', 46, 1)),
-      ex('e2', 'A scary sound woke me.', '一个可怕的声音把我吵醒。', notebookScene('feeling', 46, 2)),
-      ex('e3', 'The dark hall is scary.', '黑暗的大厅很可怕。', notebookScene('feeling', 46, 3)),
+      ex('e2', 'A scary sound woke me.', '一个可怕的声音把我吵醒了。', notebookScene('feeling', 46, 2)),
+      ex('e3', 'The dark hall is scary.', '黑暗的大厅很吓人。', notebookScene('feeling', 46, 3)),
     ],
   }),
   notebook({
@@ -2594,7 +2594,7 @@ export const wordbookMore = [
     pictureZh: '字幕',
     scene: notebookScene('book', 26, 0),
     examples: [
-      ex('e1', 'Please turn on the subtitle.', '请打开字幕。', notebookScene('book', 26, 1)),
+      ex('e1', 'Please turn on the subtitles.', '请打开字幕。', notebookScene('book', 26, 1)),
       ex('e2', 'The subtitle is in Chinese.', '字幕是中文的。', notebookScene('book', 26, 2)),
       ex('e3', 'I read the subtitle.', '我读字幕。', notebookScene('book', 26, 3)),
     ],
@@ -2624,9 +2624,9 @@ export const wordbookMore = [
     pictureZh: '交谈；会话',
     scene: notebookScene('talk', 7, 0),
     examples: [
-      ex('e1', 'We had a short conversation.', '我们进行了一次简短交谈。', notebookScene('talk', 7, 1)),
+      ex('e1', 'We had a short conversation.', '我们简短地交谈了一次。', notebookScene('talk', 7, 1)),
       ex('e2', 'The conversation was friendly.', '这次交谈很友好。', notebookScene('talk', 7, 2)),
-      ex('e3', 'Join the conversation.', '加入这次交谈。', notebookScene('talk', 7, 3)),
+      ex('e3', 'Join the conversation.', '加入这次交谈吧。', notebookScene('talk', 7, 3)),
     ],
   }),
   notebook({
@@ -2640,7 +2640,7 @@ export const wordbookMore = [
     scene: notebookScene('place', 15, 0),
     examples: [
       ex('e1', 'The kids are outside.', '孩子们在外面。', notebookScene('place', 15, 1)),
-      ex('e2', 'Please wait outside.', '请在外面等。', notebookScene('place', 15, 2)),
+      ex('e2', 'Please wait outside.', '请在外面等着。', notebookScene('place', 15, 2)),
       ex('e3', 'It is cold outside.', '外面很冷。', notebookScene('place', 15, 3)),
     ],
   }),
@@ -2672,7 +2672,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'The noise disturbed me.', '噪音打扰了我。', notebookScene('sound', 16, 1)),
       ex('e2', 'Sorry, I disturbed you.', '抱歉，我打扰你了。', notebookScene('sound', 16, 2)),
-      ex('e3', 'Rain disturbed the sleep.', '雨干扰了睡眠。', notebookScene('sound', 16, 3)),
+      ex('e3', 'Rain disturbed my sleep.', '雨打扰了我的睡眠。', notebookScene('sound', 16, 3)),
     ],
   }),
   notebook({
@@ -2686,8 +2686,8 @@ export const wordbookMore = [
     scene: notebookScene('time', 1, 0),
     examples: [
       ex('e1', 'I have been tired lately.', '我最近一直很累。', notebookScene('time', 1, 1)),
-      ex('e2', 'She reads more lately.', '她最近读得更多。', notebookScene('time', 1, 2)),
-      ex('e3', 'We met lately.', '我们最近见过。', notebookScene('time', 1, 3)),
+      ex('e2', 'She has read more lately.', '她最近读得更多。', notebookScene('time', 1, 2)),
+      ex('e3', 'She called me lately.', '她最近给我打过电话。', notebookScene('time', 1, 3)),
     ],
   }),
   notebook({
@@ -2702,8 +2702,8 @@ export const wordbookMore = [
     scene: notebookScene('feeling', 42, 0),
     examples: [
       ex('e1', 'He felt frustrated today.', '他今天感到沮丧。', notebookScene('feeling', 42, 1)),
-      ex('e2', 'The delay frustrated her.', '拖延让她沮丧。', notebookScene('feeling', 42, 2)),
-      ex('e3', 'Do not stay frustrated.', '不要一直沮丧。', notebookScene('feeling', 42, 3)),
+      ex('e2', 'The delay frustrated her.', '拖延让她很挫败。', notebookScene('feeling', 42, 2)),
+      ex('e3', 'Do not remain frustrated.', '不要一直感到挫败。', notebookScene('feeling', 42, 3)),
     ],
   }),
   notebook({
@@ -2719,7 +2719,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'I regret that choice.', '我后悔那个选择。', notebookScene('feeling', 49, 1)),
       ex('e2', 'She felt deep regret.', '她感到深深的后悔。', notebookScene('feeling', 49, 2)),
-      ex('e3', 'Do not regret the try.', '不要后悔这次尝试。', notebookScene('feeling', 49, 3)),
+      ex('e3', 'Do not regret trying.', '不要后悔去尝试。', notebookScene('feeling', 49, 3)),
     ],
   }),
   notebook({
@@ -2749,7 +2749,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Do not worry about it.', '不要担心这件事。', notebookScene('feeling', 29, 1)),
       ex('e2', 'I worry about the test.', '我担心这次测验。', notebookScene('feeling', 29, 2)),
-      ex('e3', 'Her worry is clear.', '她的担心很明显。', notebookScene('feeling', 29, 3)),
+      ex('e3', 'Her worry is clear.', '她的担心显而易见。', notebookScene('feeling', 29, 3)),
     ],
   }),
   notebook({
@@ -2762,9 +2762,9 @@ export const wordbookMore = [
     pictureZh: '误解了',
     scene: notebookScene('talk', 24, 0),
     examples: [
-      ex('e1', 'I misunderstood the question.', '我误会了这个问题。', notebookScene('talk', 24, 1)),
-      ex('e2', 'She misunderstood his joke.', '她误会了他的玩笑。', notebookScene('talk', 24, 2)),
-      ex('e3', 'They misunderstood the plan.', '他们误会了这个计划。', notebookScene('talk', 24, 3)),
+      ex('e1', 'I misunderstood the question.', '我误解了这个问题。', notebookScene('talk', 24, 1)),
+      ex('e2', 'She misunderstood his joke.', '她误解了他的玩笑。', notebookScene('talk', 24, 2)),
+      ex('e3', 'They misunderstood the plan.', '他们误解了这个计划。', notebookScene('talk', 24, 3)),
     ],
   }),
   notebook({
@@ -2778,7 +2778,7 @@ export const wordbookMore = [
     scene: notebookScene('travel', 34, 0),
     examples: [
       ex('e1', 'We are hiking tomorrow.', '我们明天去徒步。', notebookScene('travel', 34, 1)),
-      ex('e2', 'Hiking needs good shoes.', '徒步需要好鞋。', notebookScene('travel', 34, 2)),
+      ex('e2', 'Hiking needs good shoes.', '徒步需要一双好鞋。', notebookScene('travel', 34, 2)),
       ex('e3', 'They enjoy hiking.', '他们喜欢徒步。', notebookScene('travel', 34, 3)),
     ],
   }),
@@ -2795,7 +2795,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'This word is important.', '这个词很重要。', notebookScene('rule', 40, 1)),
       ex('e2', 'Sleep is important.', '睡眠很重要。', notebookScene('rule', 40, 2)),
-      ex('e3', 'An important call came.', '来了一个重要电话。', notebookScene('rule', 40, 3)),
+      ex('e3', 'An important call came.', '来了一个重要的电话。', notebookScene('rule', 40, 3)),
     ],
   }),
   notebook({
@@ -2811,7 +2811,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Grammar takes practice.', '语法需要练习。', notebookScene('book', 43, 1)),
       ex('e2', 'I study grammar daily.', '我每天学习语法。', notebookScene('book', 43, 2)),
-      ex('e3', 'This grammar is simple.', '这个语法很简单。', notebookScene('book', 43, 3)),
+      ex('e3', 'This grammar is simple.', '这条语法很简单。', notebookScene('book', 43, 3)),
     ],
   }),
   notebook({
@@ -2841,7 +2841,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'The rich soil is dark.', '肥沃的土壤是深色的。', notebookScene('money', 22, 1)),
       ex('e2', 'He is not rich.', '他并不富有。', notebookScene('money', 22, 2)),
-      ex('e3', 'This soup is rich.', '这汤味道很浓。', notebookScene('money', 22, 3)),
+      ex('e3', 'This soup is rich.', '这汤味道很浓郁。', notebookScene('money', 22, 3)),
     ],
   }),
   notebook({
@@ -2886,7 +2886,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'I run every morning.', '我每天早上跑步。', notebookScene('move', 7, 1)),
       ex('e2', 'Please do not run.', '请不要跑。', notebookScene('move', 7, 2)),
-      ex('e3', 'They run to the bus.', '他们跑向公交车。', notebookScene('move', 7, 3)),
+      ex('e3', 'They run to the bus.', '他们跑向那辆公交车。', notebookScene('move', 7, 3)),
     ],
   }),
   notebook({
@@ -2899,9 +2899,9 @@ export const wordbookMore = [
     pictureZh: '确定的；某个',
     scene: notebookScene('rule', 42, 0),
     examples: [
-      ex('e1', 'I am certain of it.', '我对这件事是确定的。', notebookScene('rule', 42, 1)),
-      ex('e2', 'One certain fact remains.', '有一个确定的事实还在。', notebookScene('rule', 42, 2)),
-      ex('e3', 'She felt certain.', '她感到确定。', notebookScene('rule', 42, 3)),
+      ex('e1', 'I am certain of it.', '我对此很确定。', notebookScene('rule', 42, 1)),
+      ex('e2', 'One certain fact remains.', '还有一个确定的事实。', notebookScene('rule', 42, 2)),
+      ex('e3', 'She felt certain.', '她感到很确定。', notebookScene('rule', 42, 3)),
     ],
   }),
   notebook({
@@ -2916,7 +2916,7 @@ export const wordbookMore = [
     scene: notebookScene('talk', 13, 0),
     examples: [
       ex('e1', 'Actually, I agree.', '事实上，我同意。', notebookScene('talk', 13, 1)),
-      ex('e2', 'She actually finished.', '她事实上已经完成了。', notebookScene('talk', 13, 2)),
+      ex('e2', 'She actually finished.', '她其实已经完成了。', notebookScene('talk', 13, 2)),
       ex('e3', 'Actually, it is easy.', '事实上，这很容易。', notebookScene('talk', 13, 3)),
     ],
   }),
@@ -3009,7 +3009,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'They help each other.', '他们互相帮助。', notebookScene('people', 42, 1)),
       ex('e2', 'We know each other.', '我们彼此认识。', notebookScene('people', 42, 2)),
-      ex('e3', 'Look at each other.', '看着彼此。', notebookScene('people', 42, 3)),
+      ex('e3', 'Look at each other.', '看着对方。', notebookScene('people', 42, 3)),
     ],
   }),
   notebook({
@@ -3024,7 +3024,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'Cat is a singular noun.', 'cat 是单数名词。', notebookScene('book', 19, 1)),
       ex('e2', 'Use the singular form.', '用单数形式。', notebookScene('book', 19, 2)),
-      ex('e3', 'This verb is singular.', '这个动词是单数。', notebookScene('book', 19, 3)),
+      ex('e3', 'This verb is singular.', '这个动词用的是单数。', notebookScene('book', 19, 3)),
     ],
   }),
   notebook({
@@ -3086,7 +3086,7 @@ export const wordbookMore = [
     examples: [
       ex('e1', 'The two bags are similar.', '这两个包很相似。', notebookScene('rule', 3, 1)),
       ex('e2', 'We have similar plans.', '我们有相似的计划。', notebookScene('rule', 3, 2)),
-      ex('e3', 'Her voice is similar.', '她的声音很像。', notebookScene('rule', 3, 3)),
+      ex('e3', 'Her voice is similar to mine.', '她的声音和我的很像。', notebookScene('rule', 3, 3)),
     ],
   }),
   notebook({
@@ -3100,7 +3100,7 @@ export const wordbookMore = [
     focus: true,
     scene: notebookScene('travel', 37, 0),
     examples: [
-      ex('e1', 'The town is five kilometers away.', '镇子在五公里外。', notebookScene('travel', 37, 1)),
+      ex('e1', 'The town is five kilometers away.', '镇子在五公里以外。', notebookScene('travel', 37, 1)),
       ex('e2', 'We walked two kilometers.', '我们走了两公里。', notebookScene('travel', 37, 2)),
       ex('e3', 'Ten kilometers is far.', '十公里很远。', notebookScene('travel', 37, 3)),
     ],
@@ -3115,7 +3115,7 @@ export const wordbookMore = [
     pictureZh: '文化',
     scene: notebookScene('book', 22, 0),
     examples: [
-      ex('e1', 'Food shows local culture.', '食物体现当地文化。', notebookScene('book', 22, 1)),
+      ex('e1', 'Food shows local culture.', '食物能体现当地文化。', notebookScene('book', 22, 1)),
       ex('e2', 'She studies Chinese culture.', '她学习中国文化。', notebookScene('book', 22, 2)),
       ex('e3', 'Culture changes slowly.', '文化变化得很慢。', notebookScene('book', 22, 3)),
     ],
@@ -3147,7 +3147,7 @@ export const wordbookMore = [
     focus: true,
     scene: notebookScene('people', 7, 0),
     examples: [
-      ex('e1', 'She met her counterpart.', '她见到了对应的那个人。', notebookScene('people', 7, 1)),
+      ex('e1', 'She met her counterpart.', '她见到了对应的那位同行。', notebookScene('people', 7, 1)),
       ex('e2', 'This tool has no counterpart.', '这个工具没有对应物。', notebookScene('people', 7, 2)),
       ex('e3', 'His counterpart agreed.', '他的对应方同意了。', notebookScene('people', 7, 3)),
     ],
@@ -3162,7 +3162,7 @@ export const wordbookMore = [
     pictureZh: '作者；作家',
     scene: notebookScene('book', 9, 0),
     examples: [
-      ex('e1', 'The author signed books.', '作者在书上签名。', notebookScene('book', 9, 1)),
+      ex('e1', 'The author signed books.', '作者在这些书上签名。', notebookScene('book', 9, 1)),
       ex('e2', 'Who is the author?', '作者是谁？', notebookScene('book', 9, 2)),
       ex('e3', 'I met the author.', '我见到了作者。', notebookScene('book', 9, 3)),
     ],

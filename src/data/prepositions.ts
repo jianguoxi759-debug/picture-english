@@ -51,9 +51,9 @@ export const prepositions = [
     pictureZh: '一样东西贴在一个面上，两个表面碰在一起。',
     scene: [ground, bar(64, 148, 192), ball(160, 108, 28), contact(160, 140)],
     examples: [
-      ex('cup', 'The cup is on the table.', '杯子贴在桌面这个平面上。', [ground, bar(48, 136, 160), cup(100, 96), contact(118, 132)]),
-      ex('photo', 'The photo is on the wall.', '墙也是一个面，照片贴在上面。', [wall(168, 36, 90, 130), block(186, 58, 54, 64), contact(186, 90)]),
-      ex('phone', 'She is on the phone.', '她的注意力贴在这通电话上。', [ground, buddy(120, 166), phone(150, 100), arc('M166 108 C 210 70, 240 120, 280 90', 280, 90, 20, 5)]),
+      ex('cup', 'The cup is on the table.', '杯子在桌子上。', [ground, bar(48, 136, 160), cup(100, 96), contact(118, 132)]),
+      ex('photo', 'The photo is on the wall.', '照片挂在墙上。', [wall(168, 36, 90, 130), block(186, 58, 54, 64), contact(186, 90)]),
+      ex('phone', 'She is on the phone.', '她正在打电话。', [ground, buddy(120, 166), phone(150, 100), arc('M166 108 C 210 70, 240 120, 280 90', 280, 90, 20, 5)]),
     ],
   }),
   prep({
@@ -63,9 +63,9 @@ export const prepositions = [
     pictureZh: '一样东西待在一个有边界的范围里面。',
     scene: [box(78, 42, 164, 116), ball(160, 100, 16)],
     examples: [
-      ex('keys', 'The keys are in the bag.', '钥匙在包这个容器里面。', [bag(110, 48), key(168, 120)]),
-      ex('room', 'He is in the kitchen.', '人在厨房的墙里面。', [box(48, 36, 220, 128), buddy(140, 150)]),
-      ex('morning', 'I read in the morning.', '早上是一段时间，阅读在里面。', [path('M54 146 Q160 36 266 146'), sun(160, 108)]),
+      ex('keys', 'The keys are in the bag.', '钥匙在包里。', [bag(110, 48), key(168, 120)]),
+      ex('room', 'He is in the kitchen.', '他在厨房里。', [box(48, 36, 220, 128), buddy(140, 150)]),
+      ex('morning', 'I read in the morning.', '我早上读书。', [path('M54 146 Q160 36 266 146'), sun(160, 108)]),
     ],
   }),
   prep({
@@ -75,9 +75,9 @@ export const prepositions = [
     pictureZh: '一个精确的点，不是一片，也不是一个容器。',
     scene: [ground, pin(160, 156)],
     examples: [
-      ex('door', 'She is at the door.', '人站在门口那个点上。', [ground, door(118, 166), buddy(150, 166), point(150, 164)]),
-      ex('seven', 'We meet at seven.', '七点是时间线上的一个点。', [clock(160, 100, 142, 128)]),
-      ex('stop', 'Wait at the bus stop.', '人停在车站那个点上。', [ground, bar(186, 48, 8), block(176, 48, 64, 28), buddy(120, 166), point(120, 164)]),
+      ex('door', 'She is at the door.', '她在门口。', [ground, door(118, 166), buddy(150, 166), point(150, 164)]),
+      ex('seven', 'We meet at seven.', '我们七点见面。', [clock(160, 100, 142, 128)]),
+      ex('stop', 'Wait at the bus stop.', '在公交站等候。', [ground, bar(186, 48, 8), block(176, 48, 64, 28), buddy(120, 166), point(120, 164)]),
     ],
   }),
   prep({
@@ -87,10 +87,10 @@ export const prepositions = [
     pictureZh: '一条弧线，从某样东西的上方经过，走到另一边。',
     scene: [ground, block(122, 112, 76, 50), overArc],
     examples: [
-      ex('jump', 'She jumped over the wall.', '她沿着弧线，从墙上方跳过去。', [ground, wall(138, 104, 44, 64), arc('M32 156 C 100 40, 210 36, 262 152', 262, 152, 100), buddy(160, 118, { pose: 'jump' })]),
-      ex('meeting', 'The meeting is over.', '弧线走到头了，会议到了另一边。', [ground, table(78, 150), mini(118, 124), mini(160, 112), mini(206, 124), arc('M28 78 C 90 36, 180 36, 252 70', 252, 70, 40)]),
-      ex('think', 'Please think it over.', '想法在脑子里走一条弧线。', [bubble(28, 28, 140, 86), card(70, 52), arc('M48 86 C 80 40, 120 40, 148 86', 148, 86, 40, 5), buddy(230, 166, { gaze: 'up' })]),
-      ex('world', 'Friends live all over town.', '同一条弧线铺在整个地方上。', [globe(), arc('M70 120 C 110 20, 210 20, 250 120', 250, 120, 70, 5)]),
+      ex('jump', 'She jumped over the wall.', '她跳过了那堵墙。', [ground, wall(138, 104, 44, 64), arc('M32 156 C 100 40, 210 36, 262 152', 262, 152, 100), buddy(160, 118, { pose: 'jump' })]),
+      ex('meeting', 'The meeting is over.', '会议结束了。', [ground, table(78, 150), mini(118, 124), mini(160, 112), mini(206, 124), arc('M28 78 C 90 36, 180 36, 252 70', 252, 70, 40)]),
+      ex('think', 'Please think it over.', '请仔细考虑一下。', [bubble(28, 28, 140, 86), card(70, 52), arc('M48 86 C 80 40, 120 40, 148 86', 148, 86, 40, 5), buddy(230, 166, { gaze: 'up' })]),
+      ex('world', 'Friends live all over town.', '朋友们住在城里各处。', [globe(), arc('M70 120 C 110 20, 210 20, 250 120', 250, 120, 70, 5)]),
     ],
   }),
   prep({
@@ -100,9 +100,9 @@ export const prepositions = [
     pictureZh: '一样东西在另一样东西的正下方，被它盖住。',
     scene: [ground, bar(70, 78, 180), ball(160, 118, 22)],
     examples: [
-      ex('bed', 'The cat is under the bed.', '猫在床板的正下方。', [ground, bed(70, 118), buddy(150, 166, { pose: 'lie', scale: 0.7 })]),
-      ex('tree', 'We sat under a tree.', '人坐在树冠的正下方。', [ground, tree(160, 150), buddy(160, 166, { pose: 'sit' })]),
-      ex('chair', 'The ball is under the chair.', '球在椅子的正下方。', [ground, chair(120, 130), ball(150, 150, 14)]),
+      ex('bed', 'The cat is under the bed.', '猫在床底下。', [ground, bed(70, 118), buddy(150, 166, { pose: 'lie', scale: 0.7 })]),
+      ex('tree', 'We sat under a tree.', '我们坐在树下。', [ground, tree(160, 150), buddy(160, 166, { pose: 'sit' })]),
+      ex('chair', 'The ball is under the chair.', '球在椅子下面。', [ground, chair(120, 130), ball(150, 150, 14)]),
     ],
   }),
   prep({
@@ -112,9 +112,9 @@ export const prepositions = [
     pictureZh: '从一边进入，穿过内部，从另一边出来。',
     scene: [block(104, 62, 112, 76), arrow(24, 100, 296, 100)],
     examples: [
-      ex('park', 'We walked through the park.', '我们从公园这头穿到那头。', [ground, tree(56, 166), tree(260, 166), buddy(160, 166, { pose: 'run' }), arrow(16, 140, 300, 140)]),
-      ex('glass', 'I see through the glass.', '视线从玻璃这边穿到那边。', [ground, block(120, 48, 80, 100), buddy(60, 166), arrow(80, 100, 250, 100, 5)]),
-      ex('letter', 'Please read through this.', '目光从开头穿到结尾。', [book(90, 36), arrow(120, 50, 170, 150, 5)]),
+      ex('park', 'We walked through the park.', '我们穿过了公园。', [ground, tree(56, 166), tree(260, 166), buddy(160, 166, { pose: 'run' }), arrow(16, 140, 300, 140)]),
+      ex('glass', 'I see through the glass.', '我透过玻璃看。', [ground, block(120, 48, 80, 100), buddy(60, 166), arrow(80, 100, 250, 100, 5)]),
+      ex('letter', 'Please read through this.', '请把这份从头读到尾。', [book(90, 36), arrow(120, 50, 170, 150, 5)]),
     ],
   }),
   prep({
@@ -124,9 +124,9 @@ export const prepositions = [
     pictureZh: '本来贴在面上，现在离开了，不再接触。',
     scene: [ground, bar(70, 150, 180), ball(160, 78, 24, { float: true }), gap(160, 118)],
     examples: [
-      ex('shoes', 'Please take off your shoes.', '鞋子离开脚，中间出现一道缝。', [ground, bar(70, 150, 70), ball(180, 110, 16, { float: true }), gap(160, 132)]),
-      ex('lights', 'The lights are off now.', '灯光离开了灯泡。', [bulb(150, 90, false)]),
-      ex('bus', 'We got off the bus.', '人离开公交车这个面。', [ground, bus(36, 162), buddy(230, 166, { pose: 'run', flip: true }), arrow(180, 120, 230, 100, 5)]),
+      ex('shoes', 'Please take off your shoes.', '请把鞋脱掉。', [ground, bar(70, 150, 70), ball(180, 110, 16, { float: true }), gap(160, 132)]),
+      ex('lights', 'The lights are off now.', '灯现在关了。', [bulb(150, 90, false)]),
+      ex('bus', 'We got off the bus.', '我们下了公交车。', [ground, bus(36, 162), buddy(230, 166, { pose: 'run', flip: true }), arrow(180, 120, 230, 100, 5)]),
     ],
   }),
   prep({
@@ -136,9 +136,9 @@ export const prepositions = [
     pictureZh: '方向往上，离开下面，去到更高的地方。',
     scene: [ground, buddy(110, 166, { gaze: 'up' }), up()],
     examples: [
-      ex('sky', 'Look up at the sky.', '头抬起来，目光向上。', [ground, buddy(100, 166, { gaze: 'up' }), star(210, 48), up(250, 140, 70)]),
-      ex('balloon', 'The balloon went up high.', '气球离开地面，向上走。', [ground, ball(120, 70, 22, { float: true }), up(200, 150, 90)]),
-      ex('hands', 'Put your hands up now.', '双手离开身体两侧，向上。', [ground, buddy(120, 166, { pose: 'stretch' }), up()]),
+      ex('sky', 'Look up at the sky.', '抬头看天空。', [ground, buddy(100, 166, { gaze: 'up' }), star(210, 48), up(250, 140, 70)]),
+      ex('balloon', 'The balloon went up high.', '气球升得很高。', [ground, ball(120, 70, 22, { float: true }), up(200, 150, 90)]),
+      ex('hands', 'Put your hands up now.', '现在把手举起来。', [ground, buddy(120, 166, { pose: 'stretch' }), up()]),
     ],
   }),
   prep({
@@ -148,9 +148,9 @@ export const prepositions = [
     pictureZh: '方向往下，从高处落到更低的地方。',
     scene: [ground, buddy(110, 166, { pose: 'sit' }), down()],
     examples: [
-      ex('sit', 'Please sit down here.', '人从站着落到椅子上。', [ground, chair(80, 150), buddy(150, 166, { pose: 'sit' }), down(240, 60, 80)]),
-      ex('rain', 'The rain comes down.', '雨从上面落到地面。', [ground, cloud(100, 50), down(160, 70, 80), down(210, 78, 70)]),
-      ex('ball', 'The ball fell down.', '球从高处落到下面。', [ground, ball(140, 70, 18, { float: true }), down(200, 60, 90)]),
+      ex('sit', 'Please sit down here.', '请在这里坐下。', [ground, chair(80, 150), buddy(150, 166, { pose: 'sit' }), down(240, 60, 80)]),
+      ex('rain', 'The rain comes down.', '雨落下来。', [ground, cloud(100, 50), down(160, 70, 80), down(210, 78, 70)]),
+      ex('ball', 'The ball fell down.', '球掉下来了。', [ground, ball(140, 70, 18, { float: true }), down(200, 60, 90)]),
     ],
   }),
   prep({
@@ -160,9 +160,9 @@ export const prepositions = [
     pictureZh: '从有边界的里面，走到边界的外面。',
     scene: [box(40, 50, 120, 100), arrow(130, 100, 280, 100), ball(250, 100, 14)],
     examples: [
-      ex('room', 'Come out of the room.', '人从房间里面走到外面。', [box(36, 48, 120, 110), buddy(210, 166, { pose: 'run' }), arrow(130, 110, 200, 120, 5)]),
-      ex('cat', 'The cat went out.', '猫离开里面，到了外面。', [house(40, 166), buddy(200, 166, { pose: 'run' }), arrow(120, 130, 190, 130, 5)]),
-      ex('book', 'Take the book out.', '书从容器里面被拿到外面。', [box(40, 56, 110, 90), book(190, 50), arrow(140, 100, 190, 90, 5)]),
+      ex('room', 'Come out of the room.', '从房间里出来。', [box(36, 48, 120, 110), buddy(210, 166, { pose: 'run' }), arrow(130, 110, 200, 120, 5)]),
+      ex('cat', 'The cat went out.', '猫出去了。', [house(40, 166), buddy(200, 166, { pose: 'run' }), arrow(120, 130, 190, 130, 5)]),
+      ex('book', 'Take the book out.', '把书拿出来。', [box(40, 56, 110, 90), book(190, 50), arrow(140, 100, 190, 90, 5)]),
     ],
   }),
   prep({
@@ -172,9 +172,9 @@ export const prepositions = [
     pictureZh: '从外面走进一个有边界的里面。',
     scene: [box(150, 48, 130, 110), arrow(30, 100, 160, 100), ball(200, 100, 14)],
     examples: [
-      ex('room', 'She walked into the room.', '她从门外走进房间里面。', [box(150, 40, 130, 120), buddy(70, 166, { pose: 'run' }), arrow(100, 120, 170, 110, 5)]),
-      ex('cup', 'Pour water into the cup.', '水从外面进到杯子里面。', [cup(180, 90), arrow(40, 70, 180, 100, 5), ball(200, 110, 8)]),
-      ex('car', 'He got into the car.', '人从外面进到车里面。', [bus(150, 160), buddy(70, 166, { pose: 'run' }), arrow(110, 130, 160, 120, 5)]),
+      ex('room', 'She walked into the room.', '她走进了房间。', [box(150, 40, 130, 120), buddy(70, 166, { pose: 'run' }), arrow(100, 120, 170, 110, 5)]),
+      ex('cup', 'Pour water into the cup.', '把水倒进杯子里。', [cup(180, 90), arrow(40, 70, 180, 100, 5), ball(200, 110, 8)]),
+      ex('car', 'He got into the car.', '他上了车。', [bus(150, 160), buddy(70, 166, { pose: 'run' }), arrow(110, 130, 160, 120, 5)]),
     ],
   }),
   prep({
@@ -184,9 +184,9 @@ export const prepositions = [
     pictureZh: '从别处移动，落到一个面上，然后贴住。',
     scene: [ground, bar(120, 140, 150), arrow(40, 80, 160, 130), ball(200, 112, 16)],
     examples: [
-      ex('bed', 'The cat jumped onto the bed.', '猫从别处落到床这个面上。', [ground, bed(90, 140), buddy(70, 150, { pose: 'jump', scale: 0.7 }), arrow(40, 90, 120, 120, 5)]),
-      ex('table', 'Put the cup onto the table.', '杯子被放到桌面上。', [ground, bar(100, 140, 160), cup(180, 100), arrow(40, 90, 170, 120, 5)]),
-      ex('bus', 'Please step onto the bus.', '人从地面迈到公交车的面上。', [ground, bus(140, 162), buddy(60, 166, { pose: 'run' }), arrow(90, 140, 150, 120, 5)]),
+      ex('bed', 'The cat jumped onto the bed.', '猫跳上了床。', [ground, bed(90, 140), buddy(70, 150, { pose: 'jump', scale: 0.7 }), arrow(40, 90, 120, 120, 5)]),
+      ex('table', 'Put the cup onto the table.', '把杯子放到桌子上。', [ground, bar(100, 140, 160), cup(180, 100), arrow(40, 90, 170, 120, 5)]),
+      ex('bus', 'Please step onto the bus.', '请迈上公交车。', [ground, bus(140, 162), buddy(60, 166, { pose: 'run' }), arrow(90, 140, 150, 120, 5)]),
     ],
   }),
   prep({
@@ -196,9 +196,9 @@ export const prepositions = [
     pictureZh: '从这边横着走到对面，中间隔着一段。',
     scene: [ground, path('M150 40 V168'), arrow(40, 110, 280, 110)],
     examples: [
-      ex('street', 'Walk across the street.', '从马路这边横走到那边。', [ground, path('M160 50 V170'), buddy(70, 166, { pose: 'run' }), arrow(90, 130, 250, 130, 5)]),
-      ex('river', 'She swam across the river.', '她从河这边横到河那边。', [path('M20 120 C 100 90, 200 150, 300 110'), buddy(60, 100, { pose: 'run', scale: 0.8 }), arrow(40, 80, 260, 90, 5)]),
-      ex('room', 'He walked across the room.', '他从房间这边横走到那边。', [box(30, 36, 260, 130), arrow(50, 100, 260, 100, 5)]),
+      ex('street', 'Walk across the street.', '走过这条街。', [ground, path('M160 50 V170'), buddy(70, 166, { pose: 'run' }), arrow(90, 130, 250, 130, 5)]),
+      ex('river', 'She swam across the river.', '她游过了这条河。', [path('M20 120 C 100 90, 200 150, 300 110'), buddy(60, 100, { pose: 'run', scale: 0.8 }), arrow(40, 80, 260, 90, 5)]),
+      ex('room', 'He walked across the room.', '他走过了房间。', [box(30, 36, 260, 130), arrow(50, 100, 260, 100, 5)]),
     ],
   }),
   prep({
@@ -208,9 +208,9 @@ export const prepositions = [
     pictureZh: '跟着一条已经有的线往前走，不离开它。',
     scene: [ground, path('M30 150 C 100 120, 180 150, 290 110'), buddy(150, 150, { pose: 'run', scale: 0.85 })],
     examples: [
-      ex('river', 'We walked along the river.', '我们的脚跟着河岸那条线。', [path('M20 140 C 90 100, 180 150, 300 90'), buddy(140, 145, { pose: 'run', scale: 0.8 })]),
-      ex('road', 'Trees grow along the road.', '树贴着路的那条线排列。', [ground, path('M30 150 H290'), tree(80, 166), tree(160, 166), tree(240, 166)]),
-      ex('me', 'Please come along with me.', '你跟着我走的那条线。', [ground, buddy(90, 166, { pose: 'run' }), buddy(170, 166, { pose: 'run', scale: 0.9 }), arrow(120, 120, 230, 120, 5)]),
+      ex('river', 'We walked along the river.', '我们沿着河边走。', [path('M20 140 C 90 100, 180 150, 300 90'), buddy(140, 145, { pose: 'run', scale: 0.8 })]),
+      ex('road', 'Trees grow along the road.', '树沿着路边生长。', [ground, path('M30 150 H290'), tree(80, 166), tree(160, 166), tree(240, 166)]),
+      ex('me', 'Please come along with me.', '请跟我一起来。', [ground, buddy(90, 166, { pose: 'run' }), buddy(170, 166, { pose: 'run', scale: 0.9 }), arrow(120, 120, 230, 120, 5)]),
     ],
   }),
   prep({
@@ -220,9 +220,9 @@ export const prepositions = [
     pictureZh: '路线绕着一个东西走一圈，把它围在中间。',
     scene: [block(136, 78, 48, 48), ring(160, 102, 62)],
     examples: [
-      ex('tree', 'Kids ran around the tree.', '孩子们绕着树跑了一圈。', [tree(160, 150), ring(160, 110, 58), buddy(70, 166, { pose: 'run', scale: 0.75 })]),
-      ex('room', 'She looked around the room.', '目光在房间里转了一圈。', [box(50, 36, 220, 130), ring(160, 100, 40), buddy(160, 150, { scale: 0.8 })]),
-      ex('neck', 'A scarf is around her neck.', '围巾绕着脖子这一圈。', [buddy(160, 166), ring(160, 120, 28)]),
+      ex('tree', 'Kids ran around the tree.', '孩子们绕着树跑。', [tree(160, 150), ring(160, 110, 58), buddy(70, 166, { pose: 'run', scale: 0.75 })]),
+      ex('room', 'She looked around the room.', '她环顾了整个房间。', [box(50, 36, 220, 130), ring(160, 100, 40), buddy(160, 150, { scale: 0.8 })]),
+      ex('neck', 'A scarf is around her neck.', '她脖子上围着一条围巾。', [buddy(160, 166), ring(160, 120, 28)]),
     ],
   }),
   prep({
@@ -232,9 +232,9 @@ export const prepositions = [
     pictureZh: '位置夹在两样东西的正中间。',
     scene: [ground, block(36, 90, 60, 70), block(224, 90, 60, 70), buddy(160, 166)],
     examples: [
-      ex('chairs', 'Sit between the two chairs.', '人坐在两把椅子的正中间。', [ground, chair(40, 150), chair(220, 150), buddy(150, 166, { pose: 'sit' })]),
-      ex('shops', 'The shop is between them.', '这家店夹在两栋房子中间。', [ground, house(20, 166), house(210, 166), block(130, 100, 50, 50)]),
-      ex('choice', 'Choose between tea or water.', '选择停在两样东西的中间。', [cup(50, 80), ball(240, 100, 20), point(160, 110)]),
+      ex('chairs', 'Sit between the two chairs.', '坐在两把椅子中间。', [ground, chair(40, 150), chair(220, 150), buddy(150, 166, { pose: 'sit' })]),
+      ex('shops', 'The shop is between them.', '商店在它们中间。', [ground, house(20, 166), house(210, 166), block(130, 100, 50, 50)]),
+      ex('choice', 'Choose between tea and water.', '在茶和水之间选一个。', [cup(50, 80), ball(240, 100, 20), point(160, 110)]),
     ],
   }),
   prep({
@@ -244,9 +244,9 @@ export const prepositions = [
     pictureZh: '在另一样东西的背后，会被它挡住一部分。',
     scene: [ground, buddy(150, 166, { fade: true }), block(120, 90, 90, 80)],
     examples: [
-      ex('door', 'The cat is behind the door.', '猫在门的背后，只露出一点。', [ground, door(110, 166), buddy(150, 166, { fade: true, scale: 0.8 })]),
-      ex('me', 'He stood behind me.', '他站在我的背后。', [ground, buddy(150, 166), buddy(175, 166, { fade: true, scale: 0.9 })]),
-      ex('cloud', 'The sun is behind clouds.', '太阳在云的背后。', [cloud(160, 100), sun(160, 100)]),
+      ex('door', 'The cat is behind the door.', '猫在门后面。', [ground, door(110, 166), buddy(150, 166, { fade: true, scale: 0.8 })]),
+      ex('me', 'He stood behind me.', '他站在我后面。', [ground, buddy(150, 166), buddy(175, 166, { fade: true, scale: 0.9 })]),
+      ex('cloud', 'The sun is behind the clouds.', '太阳躲在云后面。', [cloud(160, 100), sun(160, 100)]),
     ],
   }),
   prep({
@@ -256,21 +256,21 @@ export const prepositions = [
     pictureZh: '紧挨在旁边，不在里面，也没有穿过。',
     scene: [ground, door(70, 166), buddy(190, 166), point(160, 164)],
     examples: [
-      ex('door', 'She stood by the door.', '她站在门的旁边那个位置。', [ground, door(60, 166), buddy(180, 166)]),
-      ex('park', 'The school is by the park.', '学校紧挨着公园，在旁边。', [ground, house(40, 166), tree(220, 166), tree(270, 166)]),
-      ex('stop', 'Wait by the bus stop.', '人等在车站牌子的旁边。', [ground, block(70, 70, 50, 80), buddy(180, 166), point(140, 160)]),
+      ex('door', 'She stood by the door.', '她站在门旁边。', [ground, door(60, 166), buddy(180, 166)]),
+      ex('park', 'The school is by the park.', '学校在公园旁边。', [ground, house(40, 166), tree(220, 166), tree(270, 166)]),
+      ex('stop', 'Wait by the bus stop.', '在公交站旁边等。', [ground, block(70, 70, 50, 80), buddy(180, 166), point(140, 160)]),
     ],
   }),
   prep({
     id: 'for',
     en: 'for',
-    cardZh: '对着某人',
-    pictureZh: '一样东西朝向某个人，是给那个人的。',
+    cardZh: '给；为了；等待',
+    pictureZh: '一样东西对着某个人或某个目标，是给对方的，或是在等它到来。',
     scene: [ground, block(40, 100, 50, 50), arrow(100, 120, 200, 120), buddy(250, 166)],
     examples: [
-      ex('gift', 'This gift is for you.', '礼物的方向对着你。', [block(40, 96, 54, 54), arrow(110, 120, 200, 130, 5), buddy(250, 166)]),
-      ex('bus', 'We waited for the bus.', '等待的方向对着那辆车。', [ground, buddy(70, 166), arrow(110, 130, 190, 120, 5), bus(190, 162)]),
-      ex('key', 'This key is for the door.', '这把钥匙对着那扇门。', [key(60, 100), arrow(110, 100, 190, 120, 5), door(200, 166)]),
+      ex('gift', 'This gift is for you.', '这份礼物是给你的。', [block(40, 96, 54, 54), arrow(110, 120, 200, 130, 5), buddy(250, 166)]),
+      ex('bus', 'We waited for the bus.', '我们在等公交车。', [ground, buddy(70, 166), arrow(110, 130, 190, 120, 5), bus(190, 162)]),
+      ex('key', 'This key is for the door.', '这把钥匙是开这扇门的。', [key(60, 100), arrow(110, 100, 190, 120, 5), door(200, 166)]),
     ],
   }),
   prep({
@@ -280,9 +280,9 @@ export const prepositions = [
     pictureZh: '移动从一个地方开始，箭头从那里离开。',
     scene: [ground, house(30, 166), arrow(120, 130, 270, 120), ball(250, 110, 14)],
     examples: [
-      ex('mom', 'This letter is from Mom.', '信从一个人身边出发。', [buddy(70, 166), book(200, 60), arrow(110, 120, 200, 90, 5)]),
-      ex('shop', 'She came from the shop.', '她从商店那个起点走出来。', [ground, house(30, 166), buddy(210, 166, { pose: 'run' }), arrow(120, 130, 200, 130, 5)]),
-      ex('tap', 'Water comes from the tap.', '水从龙头那个起点流出来。', [block(40, 50, 40, 70), arrow(80, 80, 220, 120, 5), ball(240, 130, 12)]),
+      ex('mom', 'This letter is from Mom.', '这封信是妈妈寄来的。', [buddy(70, 166), book(200, 60), arrow(110, 120, 200, 90, 5)]),
+      ex('shop', 'She came from the shop.', '她从商店过来。', [ground, house(30, 166), buddy(210, 166, { pose: 'run' }), arrow(120, 130, 200, 130, 5)]),
+      ex('tap', 'Water comes from the tap.', '水从水龙头流出来。', [block(40, 50, 40, 70), arrow(80, 80, 220, 120, 5), ball(240, 130, 12)]),
     ],
   }),
   prep({
@@ -292,9 +292,9 @@ export const prepositions = [
     pictureZh: '两个一起，中间连着，不分开。',
     scene: [ground, buddy(110, 166), buddy(190, 166), path('M130 130 H190')],
     examples: [
-      ex('me', 'Please come with me.', '你和我连在一起走。', [ground, buddy(100, 166, { pose: 'run' }), buddy(180, 166, { pose: 'run' })]),
-      ex('milk', 'I want tea with milk.', '茶和奶在同一个杯子里。', [cup(140, 80), ball(160, 100, 8)]),
-      ex('sister', 'She lives with her sister.', '两个人待在同一间房子里。', [ground, house(110, 166), buddy(130, 166, { scale: 0.7 }), buddy(170, 166, { scale: 0.7 })]),
+      ex('me', 'Please come with me.', '请跟我来。', [ground, buddy(100, 166, { pose: 'run' }), buddy(180, 166, { pose: 'run' })]),
+      ex('milk', 'I want tea with milk.', '我想要加奶的茶。', [cup(140, 80), ball(160, 100, 8)]),
+      ex('sister', 'She lives with her sister.', '她和她的姐妹住在一起。', [ground, house(110, 166), buddy(130, 166, { scale: 0.7 }), buddy(170, 166, { scale: 0.7 })]),
     ],
   }),
   prep({
@@ -304,9 +304,9 @@ export const prepositions = [
     pictureZh: '箭头走到一个终点，停在那里。',
     scene: [ground, house(190, 166), arrow(40, 130, 190, 130), point(210, 140)],
     examples: [
-      ex('school', 'We go to school.', '我们走向学校这个终点。', [ground, buddy(60, 166, { pose: 'run' }), house(190, 166), arrow(100, 130, 190, 130, 5)]),
-      ex('book', 'Give this book to me.', '书被送到我这边。', [book(40, 70), arrow(120, 100, 210, 120, 5), buddy(250, 166)]),
-      ex('town', 'This road goes to town.', '这条路的终点是镇上。', [ground, path('M30 150 H200'), house(200, 166), point(230, 150)]),
+      ex('school', 'We go to school.', '我们去上学。', [ground, buddy(60, 166, { pose: 'run' }), house(190, 166), arrow(100, 130, 190, 130, 5)]),
+      ex('book', 'Give this book to me.', '把这本书给我。', [book(40, 70), arrow(120, 100, 210, 120, 5), buddy(250, 166)]),
+      ex('town', 'This road goes to town.', '这条路通向镇上。', [ground, path('M30 150 H200'), house(200, 166), point(230, 150)]),
     ],
   }),
   prep({
@@ -316,9 +316,9 @@ export const prepositions = [
     pictureZh: '用力贴向一个面，抵在上面，推着它。',
     scene: [ground, wall(190, 80, 36, 88), buddy(140, 166), contact(176, 120)],
     examples: [
-      ex('bike', 'The bike leans against the wall.', '车抵在墙面上，推着墙。', [ground, wall(200, 70, 40, 98), block(120, 110, 70, 28), contact(190, 120)]),
-      ex('door', 'He leaned against the door.', '人的身体抵在门上。', [ground, door(150, 166), buddy(130, 166), contact(160, 120)]),
-      ex('window', 'Rain beats against the window.', '雨点打在窗这个面上。', [block(120, 40, 90, 110), ball(90, 70, 8), ball(80, 110, 8), contact(120, 90)]),
+      ex('bike', 'The bike leans against the wall.', '自行车靠在墙上。', [ground, wall(200, 70, 40, 98), block(120, 110, 70, 28), contact(190, 120)]),
+      ex('door', 'He leaned against the door.', '他靠在门上。', [ground, door(150, 166), buddy(130, 166), contact(160, 120)]),
+      ex('window', 'Rain beats against the window.', '雨打在窗户上。', [block(120, 40, 90, 110), ball(90, 70, 8), ball(80, 110, 8), contact(120, 90)]),
     ],
   }),
   prep({
@@ -328,9 +328,9 @@ export const prepositions = [
     pictureZh: '在另一样东西的上方，中间有空，并不贴住。',
     scene: [ground, bar(80, 140, 160), ball(160, 60, 20), gap(160, 100)],
     examples: [
-      ex('lamp', 'The lamp is above the table.', '灯在桌子上方，并不贴着桌面。', [ground, table(80, 150), bulb(160, 48, true), gap(160, 100)]),
-      ex('birds', 'Birds fly above the trees.', '鸟在树的上方飞，不挨着树。', [ground, tree(80, 166), tree(230, 166), ball(160, 48, 12, { float: true })]),
-      ex('picture', 'The picture hangs above me.', '画在我的头顶上方。', [ground, buddy(160, 166), block(130, 36, 60, 40)]),
+      ex('lamp', 'The lamp is above the table.', '灯在桌子上方。', [ground, table(80, 150), bulb(160, 48, true), gap(160, 100)]),
+      ex('birds', 'Birds fly above the trees.', '鸟在树的上方飞。', [ground, tree(80, 166), tree(230, 166), ball(160, 48, 12, { float: true })]),
+      ex('picture', 'The picture hangs above me.', '这幅画挂在我上方。', [ground, buddy(160, 166), block(130, 36, 60, 40)]),
     ],
   }),
   prep({
@@ -340,9 +340,9 @@ export const prepositions = [
     pictureZh: '在另一样东西的下方，中间有空，并不贴住。',
     scene: [bar(70, 60, 180), ball(160, 130, 20), gap(160, 96)],
     examples: [
-      ex('valley', 'The valley is below us.', '山谷在我们脚下更低的地方。', [buddy(160, 70, { scale: 0.7 }), path('M40 150 Q160 190 280 150'), ball(160, 150, 10)]),
-      ex('name', 'Write your name below.', '名字写在这条线的下方。', [bar(60, 70, 200), path('M80 120 H240')]),
-      ex('fish', 'Fish swim below the boat.', '鱼在船的下方水里。', [block(110, 48, 100, 28), ball(160, 130, 12), ball(120, 150, 8)]),
+      ex('valley', 'The valley is below us.', '山谷在我们下方。', [buddy(160, 70, { scale: 0.7 }), path('M40 150 Q160 190 280 150'), ball(160, 150, 10)]),
+      ex('name', 'Write your name below.', '把你的名字写在下面。', [bar(60, 70, 200), path('M80 120 H240')]),
+      ex('fish', 'Fish swim below the boat.', '鱼在船下面游。', [block(110, 48, 100, 28), ball(160, 130, 12), ball(120, 150, 8)]),
     ],
   }),
   prep({
@@ -352,9 +352,9 @@ export const prepositions = [
     pictureZh: '从旁边走过去，并不停在那个点上。',
     scene: [ground, house(120, 166), arrow(20, 140, 290, 120), buddy(40, 150, { pose: 'run', scale: 0.75 })],
     examples: [
-      ex('shop', 'She walked past the shop.', '她从店旁边走过去，没有停下。', [ground, house(110, 166), buddy(240, 166, { pose: 'run' }), arrow(40, 140, 280, 130, 5)]),
-      ex('bus', 'The bus went past us.', '车从我们旁边开过去了。', [ground, buddy(80, 166), bus(160, 150), arrow(140, 110, 290, 100, 5)]),
-      ex('school', 'We drove past the school.', '我们从学校旁边经过，没有进去。', [ground, house(100, 166), arrow(30, 130, 290, 120)]),
+      ex('shop', 'She walked past the shop.', '她走过了那家商店。', [ground, house(110, 166), buddy(240, 166, { pose: 'run' }), arrow(40, 140, 280, 130, 5)]),
+      ex('bus', 'The bus went past us.', '公交车从我们旁边开过去了。', [ground, buddy(80, 166), bus(160, 150), arrow(140, 110, 290, 100, 5)]),
+      ex('school', 'We drove past the school.', '我们开车经过了学校。', [ground, house(100, 166), arrow(30, 130, 290, 120)]),
     ],
   }),
 ]

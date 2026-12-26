@@ -57,7 +57,7 @@ export const wordbook = [
     scene: [ground, star(160, 48), buddy(160, 166, { mood: 'smile', gaze: 'up' })],
     examples: [
       ex('team', 'The glory belongs to the team.', '这份荣耀属于这支队伍。', [ground, star(160, 42), buddy(90, 166), buddy(160, 166), buddy(230, 166)]),
-      ex('win', 'She felt glory after the win.', '获胜后她感到很光荣。', [ground, buddy(120, 166, { mood: 'smile' }), star(200, 56), check(250, 120)]),
+      ex('win', 'The win brought her glory.', '这次胜利给她带来了荣耀。', [ground, buddy(120, 166, { mood: 'smile' }), star(200, 56), check(250, 120)]),
       ex('room', 'Glory filled the quiet room.', '安静的房间里充满了荣耀。', [box(48, 36, 220, 128), star(160, 78), buddy(160, 150)]),
     ],
   }),
@@ -87,9 +87,9 @@ export const wordbook = [
     note: '笔记本上写成了 employess。正确拼写是 employees，结尾是 ees，不是 ess。',
     scene: [ground, house(40, 166), buddy(150, 166), buddy(210, 166), coin(260, 70)],
     examples: [
-      ex('office', 'The employees work in the office.', '雇员们在办公室里做事。', [box(40, 36, 240, 128), buddy(110, 150), buddy(180, 150), table(90, 140, 140)]),
+      ex('office', 'The employees work in the office.', '员工们在办公室工作。', [box(40, 36, 240, 128), buddy(110, 150), buddy(180, 150), table(90, 140, 140)]),
       ex('pay', 'The company pays its employees.', '公司把工资发给雇员。', [ground, house(36, 166), coin(140, 80), arrow(170, 100, 220, 130), buddy(250, 166)]),
-      ex('meet', 'New employees meet on Monday.', '新雇员在星期一见面。', [ground, clock(70, 70, 70, 48), buddy(160, 166), buddy(230, 166)]),
+      ex('meet', 'New employees meet on Monday.', '新员工星期一见面。', [ground, clock(70, 70, 70, 48), buddy(160, 166), buddy(230, 166)]),
     ],
   }),
   notebook({
@@ -102,8 +102,8 @@ export const wordbook = [
     pictureZh: '秒（second 的缩写）',
     scene: [clock(160, 100, 160, 62), dots(160, 150)],
     examples: [
-      ex('wait', 'Wait one sec, please.', '请稍等一秒。', [ground, buddy(110, 166), clock(220, 80, 220, 52)]),
-      ex('back', 'I will be back in a sec.', '我过一秒就回来。', [ground, door(60, 166), buddy(180, 166, { pose: 'run' }), clock(250, 60, 250, 40)]),
+      ex('wait', 'Wait one sec, please.', '请稍等一下。', [ground, buddy(110, 166), clock(220, 80, 220, 52)]),
+      ex('back', 'I will be back in a sec.', '我马上就回来。', [ground, door(60, 166), buddy(180, 166, { pose: 'run' }), clock(250, 60, 250, 40)]),
       ex('short', 'A sec is a very short time.', '一秒是很短的一段时间。', [clock(160, 96, 188, 70), bar(70, 160, 40)]),
     ],
   }),
@@ -133,7 +133,7 @@ export const wordbook = [
     note: '笔记本上写成了 schdule。正确拼写是 schedule，中间有 e：sch-e-dule。',
     scene: [card(70, 40), clock(230, 70, 230, 46), bar(96, 88, 90), bar(96, 112, 70)],
     examples: [
-      ex('today', 'Check the schedule for today.', '先看今天的日程表。', [card(60, 36), sun(230, 56), buddy(160, 166, { gaze: 'up' })]),
+      ex('today', 'Check the schedule for today.', '查看今天的日程表。', [card(60, 36), sun(230, 56), buddy(160, 166, { gaze: 'up' })]),
       ex('busy', 'My schedule is busy this week.', '这周的计划排得很满。', [card(50, 40), bar(76, 78, 100), bar(76, 102, 100), bar(76, 126, 100), clock(240, 80, 240, 52)]),
       ex('change', 'Please change the schedule.', '请改一下这张计划表。', [card(70, 44), arrow(200, 90, 250, 90), buddy(250, 166)]),
     ],
@@ -163,7 +163,7 @@ export const wordbook = [
     pictureZh: '一个月',
     scene: [card(60, 40), sun(230, 58), bar(86, 100, 120)],
     examples: [
-      ex('stay', 'I stayed there for one month.', '我在那里待了整整一个月。', [ground, house(50, 166), buddy(180, 166), card(220, 40)]),
+      ex('stay', 'I stayed there for one month.', '我在那里待了一个月。', [ground, house(50, 166), buddy(180, 166), card(220, 40)]),
       ex('later', 'Come back in one month.', '一个月以后再回来。', [ground, arrow(70, 120, 200, 120), buddy(240, 166), card(40, 40)]),
       ex('ago', 'The class started one month ago.', '这门课是一个月前开始的。', [clock(90, 80, 70, 100), card(180, 46), buddy(160, 166)]),
     ],
@@ -195,9 +195,9 @@ export const wordbook = [
     focus: true,
     scene: [ground, buddy(80, 166), card(150, 70), arrow(190, 110, 230, 130), buddy(250, 166)],
     examples: [
-      ex('book', 'This book is my recommendation.', '这本书是我推荐给你的。', [ground, buddy(90, 166), book(160, 50), arrow(210, 100, 250, 120)]),
+      ex('book', 'This book is my recommendation.', '这本书是我的推荐。', [ground, buddy(90, 166), book(160, 50), arrow(210, 100, 250, 120)]),
       ex('ask', 'Can I ask for a recommendation?', '我可以请你推荐一下吗？', [ground, buddy(120, 166, { mood: 'think' }), bubble(180, 48, 90, 50)]),
-      ex('job', 'She wrote a job recommendation.', '她写了一封工作推荐。', [card(80, 46), buddy(220, 166), star(160, 40)]),
+      ex('job', 'She wrote a job recommendation.', '她写了一封求职推荐信。', [card(80, 46), buddy(220, 166), star(160, 40)]),
     ],
   }),
   notebook({
@@ -210,7 +210,7 @@ export const wordbook = [
     pictureZh: '渠道；频道',
     scene: [path('M40 70 H280'), path('M40 110 H280'), path('M40 150 H280'), ball(70, 110, 12), arrow(100, 110, 200, 110)],
     examples: [
-      ex('news', 'News travels through many channels.', '新闻从很多渠道传出去。', [screen(40, 40), path('M120 100 H260'), ball(150, 100, 10), ball(210, 100, 10)]),
+      ex('news', 'News travels through many channels.', '新闻通过很多渠道传播。', [screen(40, 40), path('M120 100 H260'), ball(150, 100, 10), ball(210, 100, 10)]),
       ex('sales', 'They sell through online channels.', '他们通过网上的渠道卖东西。', [phone(60, 60), arrow(120, 110, 200, 110), box(220, 80, 60, 50)]),
       ex('open', 'We opened two new channels.', '我们新开了两条渠道。', [path('M50 80 H270'), path('M50 140 H270'), star(160, 110)]),
     ],
@@ -318,7 +318,7 @@ export const wordbook = [
     examples: [
       ex('drink', 'He does not drink alcohol.', '他不喝酒。', [ground, buddy(100, 166), cup(200, 100), gap(200, 140)]),
       ex('shop', 'The shop does not sell alcohol.', '这家店不卖酒。', [house(40, 166), cup(180, 90), wall(230, 70, 24, 80)]),
-      ex('dinner', 'There was alcohol at the dinner.', '晚餐桌上有酒。', [table(60, 150, 200), cup(120, 100), cup(190, 100), buddy(250, 150, { pose: 'sit' })]),
+      ex('dinner', 'There was alcohol at dinner.', '晚餐时有酒。', [table(60, 150, 200), cup(120, 100), cup(190, 100), buddy(250, 150, { pose: 'sit' })]),
     ],
   }),
   notebook({
@@ -453,7 +453,7 @@ export const wordbook = [
     scene: [ground, house(36, 166), gear(150, 90), block(200, 120, 50, 30), buddy(260, 166)],
     examples: [
       ex('job', 'He works for a mining company.', '他在一家矿业公司工作。', [ground, buddy(90, 166), house(170, 166), gear(250, 70)]),
-      ex('town', 'The mining company built the town.', '这家矿企建起了这座镇子。', [house(30, 166), house(110, 166), gear(220, 80)]),
+      ex('town', 'The mining company built the town.', '这家矿业公司建起了这座镇子。', [house(30, 166), house(110, 166), gear(220, 80)]),
       ex('truck', 'A mining company needs big trucks.', '矿业公司需要大卡车。', [ground, box(50, 100, 90, 40), gear(200, 80), house(240, 166)]),
     ],
   }),
@@ -484,7 +484,7 @@ export const wordbook = [
     scene: [ground, buddy(90, 166, { mood: 'calm', gaze: 'down' }), ring(90, 120, 46), buddy(220, 166), buddy(270, 166)],
     examples: [
       ex('quiet', 'He is quiet and introverted.', '他话不多，性格内向。', [ground, buddy(120, 166, { mood: 'calm' }), ring(120, 120, 42)]),
-      ex('party', 'She felt introverted at the party.', '在聚会上她觉得自己很内向。', [ground, buddy(70, 166, { gaze: 'down' }), buddy(180, 166), buddy(240, 166)]),
+      ex('party', 'She seemed introverted at the party.', '聚会上她显得很内向。', [ground, buddy(70, 166, { gaze: 'down' }), buddy(180, 166), buddy(240, 166)]),
       ex('friend', 'My introverted friend likes books.', '我那位内向的朋友喜欢书。', [ground, buddy(100, 166), book(180, 50)]),
     ],
   }),
@@ -515,7 +515,7 @@ export const wordbook = [
     examples: [
       ex('home', 'She is returning home now.', '她现在正在回家。', [ground, buddy(200, 166, { pose: 'run', flip: true }), house(50, 166), arrow(170, 120, 110, 120)]),
       ex('book', 'I am returning the book.', '我正在把书还回去。', [book(50, 50), arrow(140, 110, 200, 110), buddy(240, 166)]),
-      ex('soon', 'They are returning next week.', '他们下周回来。', [clock(70, 70, 70, 46), buddy(180, 166, { pose: 'run' }), house(240, 166)]),
+      ex('soon', 'They are returning next week.', '他们下周要回来。', [clock(70, 70, 70, 46), buddy(180, 166, { pose: 'run' }), house(240, 166)]),
     ],
   }),
   notebook({
@@ -530,7 +530,7 @@ export const wordbook = [
     examples: [
       ex('years', 'Their cohabitation lasted two years.', '他们同居了两年。', [house(70, 166), buddy(150, 150), buddy(200, 150), clock(250, 50, 250, 30)]),
       ex('before', 'Cohabitation came before marriage.', '同居发生在结婚之前。', [house(50, 166), buddy(140, 150), buddy(190, 150), ring(250, 80, 22)]),
-      ex('agree', 'They agreed to cohabitation.', '他们同意住在一起。', [ground, buddy(90, 166), buddy(160, 166), house(220, 166)]),
+      ex('agree', 'They agreed on cohabitation.', '他们同意同居。', [ground, buddy(90, 166), buddy(160, 166), house(220, 166)]),
     ],
   }),
   notebook({
