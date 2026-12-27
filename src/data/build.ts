@@ -12,6 +12,7 @@ export type WordPos =
   | 'pronoun'
   | 'conjunction'
   | 'sentence'
+  | 'interjection'
 
 export type Example = {
   id: string
@@ -33,6 +34,7 @@ export type Word = {
   group?: number
   pos?: WordPos
   showScene?: boolean
+  ipa?: string
 }
 
 export function ex(id: string, en: string, zh: string, scene: Glyph[]): Example {
