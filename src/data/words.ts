@@ -5,8 +5,10 @@ import { prepositions } from './prepositions.ts'
 import { verbs } from './verbs.ts'
 import { wordbook } from './wordbook.ts'
 import { wordbookMore } from './wordbookMore.ts'
+import { weeklyExisting, wordbookWeekly } from './wordbookWeekly.ts'
 
 export type { CategoryId, Example, Word }
+export { weeklyExisting }
 
 export type Category = {
   id: CategoryId
@@ -47,7 +49,7 @@ export const categories: Category[] = [
   },
 ]
 
-export const words: Word[] = [...wordbook, ...wordbookMore, ...prepositions, ...phrasals, ...verbs]
+export const words: Word[] = [...wordbook, ...wordbookMore, ...wordbookWeekly, ...prepositions, ...phrasals, ...verbs]
 
 export const wordbookGroups = [
   { id: 1, zh: '第1组', hint: 'glory 这一页' },
@@ -60,7 +62,12 @@ export const wordbookGroups = [
   { id: 8, zh: '第8组', hint: 'connection 这一页' },
   { id: 9, zh: '第9组', hint: 'recently 这一页' },
   { id: 10, zh: '第10组', hint: 'worry 这一页' },
+  { id: 11, zh: '第11组 · 每周复习 12.10–12.13', hint: '喝茶、机场、酒店、打车' },
+  { id: 12, zh: '第12组 · 每周复习 12.14–12.20', hint: '购物、餐厅、问路、入境' },
+  { id: 13, zh: '第13组 · 每周复习 12.21–12.27', hint: '地铁、退房、换钱、安检' },
 ]
+
+export const lastWordbookGroup = wordbookGroups[wordbookGroups.length - 1]?.id ?? 10
 
 function assertCatalog(list: Word[]) {
   const ids = new Set<string>()
@@ -76,9 +83,12 @@ function assertCatalog(list: Word[]) {
       problems.push(`${word.id} 没有标明词性或是否显示画面`)
     }
     const exampleIds = new Set<string>()
+    const exampleZh = new Set<string>()
     for (const example of word.examples) {
       if (exampleIds.has(example.id)) problems.push(`${word.id} 例句重复 ${example.id}`)
       exampleIds.add(example.id)
+      if (exampleZh.has(example.zh)) problems.push(`${word.id} 中文例句重复 ${example.zh}`)
+      exampleZh.add(example.zh)
       const count = example.en.trim().split(/\s+/).filter(Boolean).length
       if (count < 2 || count > 9) problems.push(`${word.id}/${example.id}「${example.en}」有 ${count} 个词`)
       if (!example.zh.trim() || !example.scene.length) problems.push(`${word.id}/${example.id} 说明或画面空了`)

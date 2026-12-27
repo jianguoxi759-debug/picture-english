@@ -3,10 +3,17 @@ import { motion } from 'framer-motion'
 import { Page } from '../components/Page.tsx'
 import { SpeakerButton } from '../components/SpeakerButton.tsx'
 import { TopBar } from '../components/TopBar.tsx'
-import { getCategory, getWord } from '../data/words.ts'
+import { getCategory, getWord, type Word } from '../data/words.ts'
 import { hasIllustration, isSentenceEntry } from '../lib/illustration.ts'
 import { useTitle } from '../lib/useTitle.ts'
 import { Scene } from '../scenes/Scene.tsx'
+
+function speakHeadword(word: Word): string {
+  if (word.pos === 'sentence' && word.en.includes('...')) {
+    return word.examples[0]?.en ?? word.en.replaceAll('...', ' ').replace(/\s+/g, ' ').trim()
+  }
+  return word.en
+}
 
 export function WordPage() {
   const { wordId = '' } = useParams()
@@ -39,8 +46,13 @@ export function WordPage() {
           <h2 className="text-[40px] font-semibold leading-tight tracking-tight" lang="en">
             {word.en}
           </h2>
-          <SpeakerButton text={word.en} />
+          <SpeakerButton text={speakHeadword(word)} />
         </div>
+        {word.ipa ? (
+          <p className="mt-1 text-[18px] leading-7 text-muted" lang="en">
+            {word.ipa}
+          </p>
+        ) : null}
         {showScene ? (
           <motion.div
             initial={{ opacity: 0, scale: 0.97 }}
